@@ -45,31 +45,25 @@ const TAGLINE = "Turn every client call into a CRM you can trust.";
 const siteAddress = () => config().APP_URL?.replace(/\/$/, "") || null;
 
 /**
- * The card at the foot of every email: a light take on the "sunrise card" banner, with Beam on a yellow sun, the
- * logo and name, the one line and the site address. Built from tables and inline styles, as email needs. The pictures
- * load from the site, so they are used only when it has a public https address; elsewhere (and where images are
- * blocked) the card still reads well from its text. It says what SalesPilot is and never claims a certification.
+ * The foot of every email. Where the site has its public https address, it is the SalesPilot banner
+ * (public/email/banner.png: Beam on a rayed yellow sun, the logo and name, the one line and the site address), shown
+ * as a picture loaded from the site and linked to it. It is never attached to the email. Elsewhere it is a text card in
+ * the same colours. It says what SalesPilot is and never claims a certification.
  */
 function footer(site: string | null): string {
-  const images = Boolean(site?.startsWith("https://"));
+  if (site?.startsWith("https://")) {
+    const address = site.replace(/^https:\/\//, "");
+    return `<p style="margin:28px 0 0"><a href="${escape(site)}" style="text-decoration:none"><img src="${escape(site)}/email/banner.png" width="520" height="150" alt="SalesPilot: ${escape(TAGLINE)} ${escape(address)}" style="display:block;width:100%;max-width:520px;height:auto;border:0;font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#1c1b18"></a></p>`;
+  }
   const serif = "Georgia,'Times New Roman',serif";
   const marked = (s: string) => `<span style="background:#ffe27a;border-radius:2px;padding:0 2px">${s}</span>`;
-  const wordmark = `<span style="font-family:${serif};font-size:21px;font-weight:bold;color:#1c1b18;letter-spacing:-0.4px">Sales<span style="background:#ffd43b;border-radius:5px;padding:0 5px;margin-left:2px">Pilot</span></span>`;
-  const mark = images
-    ? `<img src="${escape(site!)}/email/logo.png" width="30" height="30" alt="" style="display:block;border:0;border-radius:8px">`
-    : `<span style="display:inline-block;background:#ffd43b;color:#1c1b18;border:1.5px solid #1c1b18;border-radius:7px;padding:3px 8px;font-weight:bold;font-size:13px;font-family:Arial,sans-serif">S</span>`;
-  const brand = `<table role="presentation" style="border-collapse:collapse"><tr><td style="padding:0 9px 0 0;vertical-align:middle">${mark}</td><td style="vertical-align:middle">${wordmark}</td></tr></table>`;
-  const beam = images
-    ? `<td style="width:104px;padding:16px 0 16px 16px;vertical-align:middle"><div style="width:100px;height:100px;border-radius:50%;background:#ffd43b;border:2px solid #1c1b18;text-align:center"><img src="${escape(site!)}/email/beam.png" width="78" height="78" alt="Beam, the SalesPilot pup, waving" style="display:inline-block;border:0;margin-top:10px"></div></td>`
-    : "";
-  const stamp = `<td style="width:66px;padding:14px 14px 0 0;vertical-align:top"><div style="width:62px;height:62px;border:1.5px dashed #c2410c;border-radius:50%;color:#c2410c;font-family:Arial,sans-serif;font-size:7px;font-weight:bold;letter-spacing:0.4px;line-height:1.35;text-align:center;padding-top:17px;box-sizing:border-box">BEFORE<br>&amp; AFTER<br>EVERY CALL</div></td>`;
-  return `<table role="presentation" style="border-collapse:separate;width:100%;margin-top:28px;background:#fff8e3;background-image:linear-gradient(135deg,#fffcf5 0%,#fff8e3 55%,#fdefc2 100%);border:2px solid #1c1b18;border-radius:18px;box-shadow:4px 4px 0 #1c1b18"><tr>
-${beam}<td style="padding:16px 12px 16px 20px;vertical-align:middle">
+  const brand = `<span style="display:inline-block;background:#ffd43b;color:#1c1b18;border:1.5px solid #1c1b18;border-radius:7px;padding:3px 8px;font-weight:bold;font-size:13px;font-family:Arial,sans-serif">S</span> <span style="font-family:${serif};font-size:21px;font-weight:bold;color:#1c1b18;letter-spacing:-0.4px">Sales<span style="background:#ffd43b;border-radius:5px;padding:0 5px;margin-left:2px">Pilot</span></span>`;
+  return `<table role="presentation" style="border-collapse:separate;width:100%;margin-top:28px;background:#fff8e3;background-image:linear-gradient(135deg,#fffcf5 0%,#fff8e3 55%,#fdefc2 100%);border:2px solid #1c1b18;border-radius:18px;box-shadow:4px 4px 0 #1c1b18"><tr><td style="padding:16px 20px">
 <p style="margin:0 0 9px"><span style="display:inline-block;background:#ffd43b;color:#1c1b18;border:1.5px solid #1c1b18;border-radius:999px;padding:1px 11px 2px;font-family:${serif};font-style:italic;font-size:13px">Woof! Beam says hi</span></p>
 ${site ? `<a href="${escape(site)}" style="text-decoration:none">${brand}</a>` : brand}
 <p style="margin:9px 0 0;font-family:${serif};font-style:italic;font-size:15px;line-height:1.45;color:#1c1b18">Turn every ${marked("client call")} into a CRM you can ${marked("trust")}.</p>
 ${site ? `<p style="margin:8px 0 0;font-family:Arial,sans-serif;font-size:12px;font-weight:bold"><a href="${escape(site)}" style="color:#c2410c;text-decoration:none">${escape(site.replace(/^https?:\/\//, ""))} &rarr;</a></p>` : ""}
-</td>${stamp}</tr></table>`;
+</td></tr></table>`;
 }
 
 /** A plain, readable email with one button, and optionally a table of details (when, where, who). */

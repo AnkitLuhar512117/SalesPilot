@@ -56,12 +56,12 @@ describe("the drafted meeting's title and why", () => {
 
 describe("email footer", () => {
   afterAll(() => setEnv({ APP_URL: "" }));
-  it("shows Beam and the logo only when the site has a public https address", () => {
+  it("shows the banner picture, linked to the site, only when the site has a public https address", () => {
     setEnv({ APP_URL: "https://salespilot.example.app/" });
     const online = layout("Hello", ["Body"]).html;
-    expect(online).toContain('src="https://salespilot.example.app/email/beam.png"');
-    expect(online).toContain('src="https://salespilot.example.app/email/logo.png"');
-    expect(online).toContain('alt="Beam, the SalesPilot pup, waving"');
+    expect(online).toContain('<a href="https://salespilot.example.app" style="text-decoration:none"><img src="https://salespilot.example.app/email/banner.png"');
+    expect(online).toContain('alt="SalesPilot: Turn every client call into a CRM you can trust. salespilot.example.app"');
+    expect(online.match(/<img/g)).toHaveLength(1);
     setEnv({ APP_URL: "http://localhost:3000" });
     const local = layout("Hello", ["Body"]).html;
     expect(local).not.toContain("<img");
@@ -72,13 +72,13 @@ describe("email footer", () => {
     setEnv({ APP_URL: "https://salespilot.example.app" });
     const mail = layout("Hello", ["Body"]);
     expect(mail.text).toContain("Sent with SalesPilot · Turn every client call into a CRM you can trust. · https://salespilot.example.app");
-    expect(mail.html.replace(/<[^>]+>/g, "")).toContain("SalesPilot");
+    expect(mail.html).toContain("alt=\"SalesPilot: ");
     for (const part of [mail.text, mail.html]) {
       expect(part).not.toContain("SalesPilot AI");
       expect(part).not.toContain("Checked against what was said");
     }
-    expect(mail.html).toContain("Woof! Beam says hi");
-    expect(mail.html).toContain("EVERY CALL");
+    setEnv({ APP_URL: "http://localhost:3000" });
+    expect(layout("Hello", ["Body"]).html).toContain("Woof! Beam says hi");
   });
 
   it("sends no attachment with any email, a calendar invitation included", async () => {
