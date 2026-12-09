@@ -4,7 +4,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sendContactMessage } from "../src/lib/contact/service";
 import type { Database } from "../src/lib/db/client";
 import type { VerifiedFact } from "../src/lib/domain/types";
-import { captureMailForTests, layout } from "../src/lib/email/mailer";
+import { captureMailForTests, layout, sendMail } from "../src/lib/email/mailer";
 import { inviteDescription, meetingWhy } from "../src/lib/integrations/google-calendar";
 import { nextPurpose } from "../src/lib/services/next-meeting";
 import { parseTranscript } from "../src/lib/transcripts/parse";
@@ -64,7 +64,36 @@ describe("email footer", () => {
     setEnv({ APP_URL: "http://localhost:3000" });
     const local = layout("Hello", ["Body"]).html;
     expect(local).not.toContain("<img");
-    expect(local).toContain("Turn every client call into a CRM you can trust.");
+    expect(local.replace(/<[^>]+>/g, "")).toContain("Turn every client call into a CRM you can trust.");
+  });
+
+  it("says SalesPilot, not SalesPilot AI, and makes no claim about checking", () => {
+    setEnv({ APP_URL: "https://salespilot.example.app" });
+    const mail = layout("Hello", ["Body"]);
+    expect(mail.text).toContain("Sent with SalesPilot · Turn every client call into a CRM you can trust. · https://salespilot.example.app");
+    expect(mail.html.replace(/<[^>]+>/g, "")).toContain("SalesPilot");
+    for (const part of [mail.text, mail.html]) {
+      expect(part).not.toContain("SalesPilot AI");
+      expect(part).not.toContain("Checked against what was said");
+    }
+    expect(mail.html).toContain("Woof! Beam says hi");
+    expect(mail.html).toContain("EVERY CALL");
+  });
+
+  it("attaches the banner to every email once the site has its https address, and never before", async () => {
+    setEnv({ APP_URL: "https://salespilot.example.app" });
+    const outbox = captureMailForTests();
+    await sendMail({ to: "a@example.com", subject: "Hi", ...layout("Hi", ["Body"]) }, "test");
+    const attached = outbox[0]!.attachments;
+    expect(attached).toHaveLength(1);
+    expect(attached![0]).toMatchObject({ filename: "salespilot.png", contentType: "image/png" });
+    // It is the drawn banner: a PNG file.
+    expect(attached![0]!.content.subarray(1, 4).toString()).toBe("PNG");
+    expect(attached![0]!.content.equals(readFileSync("public/email/banner.png"))).toBe(true);
+
+    setEnv({ APP_URL: "http://localhost:3000" });
+    await sendMail({ to: "b@example.com", subject: "Hi", ...layout("Hi", ["Body"]) }, "test");
+    expect(outbox[1]!.attachments).toBeUndefined();
   });
 });
 

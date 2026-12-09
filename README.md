@@ -8,7 +8,9 @@ SalesPilot AI is a B2B sales-intelligence app built around the meeting loop. Bef
 
 ![Evidence explorer: every proposed CRM change shows the exact line it came from](docs/screenshots/evidence.png)
 
-**Status:** a portfolio project, version 0.1.0. It is not deployed yet, has no real users and claims no compliance certification. See [Known limitations](docs/KNOWN_LIMITATIONS.md) and the [Test report](docs/TEST_REPORT.md) for exactly what has and hasn't been verified.
+**Live:** https://salespilot-black.vercel.app (try **Explore with sample data**; no account needed).
+
+**Status:** a portfolio project, version 0.1.0. It runs on free tiers, has no real users and claims no compliance certification. See [Known limitations](docs/KNOWN_LIMITATIONS.md) and the [Test report](docs/TEST_REPORT.md) for exactly what has and hasn't been verified.
 
 ---
 

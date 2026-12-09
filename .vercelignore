@@ -1,0 +1,15 @@
+# Never uploaded when deploying from this folder with the Vercel CLI.
+.env
+.env.local
+.env*.local
+.data/
+.neon
+.claude/
+.github/modernize/
+.next/
+.next-*/
+node_modules/
+test-results/
+playwright-report/
+*.tsbuildinfo
+INTERVIEW_GUIDE.md

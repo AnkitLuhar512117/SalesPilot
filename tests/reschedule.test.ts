@@ -101,10 +101,10 @@ describe("time zones and the invitation text", () => {
     // No purpose was written, so the first two agenda points say why; the rest stays in SalesPilot.
     expect(theirs.text).toContain("Why we’re meeting: Walk through the pricing. Agree the pilot scope.");
     expect(theirs.text).not.toContain("Security questions");
-    expect(theirs.text).toContain("Sent with SalesPilot AI");
+    expect(theirs.text).toContain("Sent with SalesPilot · ");
     expect(theirs.text).toContain("Turn every client call into a CRM you can trust.");
     expect(theirs.html).toContain("Woof! Beam says hi");
-    expect(theirs.html).toContain("Turn every client call into a CRM you can trust.");
+    expect((theirs.html ?? "").replace(/<[^>]+>/g, "")).toContain("Turn every client call into a CRM you can trust.");
     const ics = theirs.calendar!.content.replace(/\r\n /g, "");
     expect(ics).toContain("4:30 PM Israel Standard Time");
     expect(ics).toContain("Scheduled with SalesPilot AI");

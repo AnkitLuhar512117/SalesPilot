@@ -1,6 +1,8 @@
 # Deployment guide: Vercel Hobby + Neon Free + Groq Free
 
-**This deployment has not been performed.** The steps follow the code and provider documentation; expect to adjust small things. Re-check [FREE_TIER_LIMITS.md](FREE_TIER_LIMITS.md) first.
+**Deployed on 9 December 2026** at https://salespilot-black.vercel.app (Vercel Hobby, Singapore `sin1`, Neon Free in Singapore), from this folder with the Vercel CLI. Checked live: the health check, the landing page, the Flight SP-101 cartoon and QR code, a guest sample workspace (the database connection), the security headers, and the MCP endpoint refusing a request without a token. Not yet checked live: Google sign-in, email sending, Groq analysis and the owner console. Re-check [FREE_TIER_LIMITS.md](FREE_TIER_LIMITS.md) before changing plans.
+
+Deploying with the CLI instead of a GitHub import: `npx vercel@latest login` (a device code you approve in the browser), `vercel link`, add the variables below with `vercel env add NAME --environment production`, then `vercel deploy --prod`. `vercel.json` sets the framework to Next.js and the region; `.vercelignore` keeps `.env.local` and local data out of the upload.
 
 ## Before you start
 - Do not add a payment card anywhere. If a step asks for one, stop.

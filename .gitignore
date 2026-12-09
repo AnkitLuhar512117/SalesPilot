@@ -16,3 +16,5 @@ next-env.d.ts
 .github/modernize/
 # Personal notes, never published
 INTERVIEW_GUIDE.md
+.env*
+!.env.example
