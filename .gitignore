@@ -1,0 +1,18 @@
+node_modules/
+.next/
+.next-*/
+.data/
+.env
+.env.local
+.env*.local
+test-results/
+playwright-report/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.neon
+# Local tool settings
+.claude/
+.github/modernize/
+# Personal notes, never published
+INTERVIEW_GUIDE.md

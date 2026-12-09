@@ -1,0 +1,184 @@
+[00:00:04] Ishaan Kapoor (Account Executive): Good morning, everyone, and thank you for giving us your Saturday.
+[00:00:10] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good morning. It's no trouble, Saturday is a working day for us.
+[00:00:16] Anand Kulkarni (Saranvi Pharma, CFO): Morning. I came back from Mumbai last night, so forgive me if I'm still waking up.
+[00:00:25] Ishaan Kapoor (Account Executive): Not at all. Was the drive back alright?
+[00:00:29] Anand Kulkarni (Saranvi Pharma, CFO): The new road helps. Four hours instead of five, which in December feels like a gift.
+[00:00:38] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Let me introduce Sunita Rao, who leads purchasing for us. She has read the proposal in detail.
+[00:00:46] Sunita Rao (Saranvi Pharma, Head of Procurement): Good morning, Ishaan, Meera. Yes, I read it twice last night, after my son's school play.
+[00:00:55] Ishaan Kapoor (Account Executive): Then we're in good hands. How was the play?
+[00:01:00] Sunita Rao (Saranvi Pharma, Head of Procurement): He was a tree. A very proud tree. He had one line and said it twice.
+[00:01:08] Ishaan Kapoor (Account Executive): That's the best kind of performance. Good morning, Farah, and is Nikhil with us?
+[00:01:16] Farah Sheikh (Saranvi Pharma, IT Manager): Good morning. Nikhil is at Bhiwandi, the Saturday dispatch is heavy. He sent his comments to Priya.
+[00:01:24] Ishaan Kapoor (Account Executive): Here is a plan for today. I'll recap the proposal in five minutes, then I'd like to hear your questions and comments, and let's leave the last part for what has to happen to get to a signature.
+[00:01:42] Sunita Rao (Saranvi Pharma, Head of Procurement): That works.
+[00:01:44] Ishaan Kapoor (Account Executive): The proposal has two parts. Phase one covers Pune, Bhiwandi and Nashik. The licence is ₹86 lakh a year for the three sites, implementation is ₹32 lakh one-time, which includes the Business Central integration, sensors for all three cold rooms and training on every shift.
+[00:02:05] Ishaan Kapoor (Account Executive): So year one for phase one is ₹1.18 crore, and years two and three are ₹86 lakh each, with the licence price fixed for three years.
+[00:02:17] Ishaan Kapoor (Account Executive): Phase two, the other eight warehouses, is priced as an option. The licence would be ₹14 lakh per site per year, and we would hold that price for eighteen months.
+[00:02:31] Meera Nair (Solutions Engineer): The project plan in the proposal starts on 4 January, with Pune live by mid-February, Bhiwandi by mid-March and Nashik by the end of March.
+[00:02:43] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The plan is good. Nikhil saw it yesterday and was happy with the night shift training.
+[00:02:51] Meera Nair (Solutions Engineer): In a little more detail: the first two weeks of January are the integration and the Pune data load. The cold-room sensors go in during the first week, because they don't depend on Business Central. Training at Pune runs over two weeks, all shifts, and then a week in parallel before the paper lists stop.
+[00:03:16] Meera Nair (Solutions Engineer): Bhiwandi follows the same pattern, with its relabelling on the two weekends before, and Nashik gets a smaller team because the site is smaller.
+[00:03:28] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And the planners? When do the transfer suggestions start?
+[00:03:33] Meera Nair (Solutions Engineer): Once two sites are live, so from Bhiwandi onwards. With only Pune there's nothing to transfer between.
+[00:03:42] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Makes sense.
+[00:03:44] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): How many sensors is that in total?
+[00:03:49] Meera Nair (Solutions Engineer): Eighteen, six per room, in the same positions as your loggers, plus one at the door of each room, which tells you how long the door was open. And three gateways.
+[00:04:03] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The door sensor will settle a few arguments at Bhiwandi.
+[00:04:09] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): He had one comment. Holi week is when many of the agency staff go home to their villages. He asked that Bhiwandi training avoids that week.
+[00:04:21] Meera Nair (Solutions Engineer): That's a fair point, and an easy one. We'll move the Bhiwandi training a week earlier. The go-live doesn't change.
+[00:04:31] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): He'll be relieved.
+[00:04:34] Ishaan Kapoor (Account Executive): Glad to hear it. Sunita, over to you.
+[00:04:39] Sunita Rao (Saranvi Pharma, Head of Procurement): Thank you. Overall the proposal is clear, and the scope matches what Priya's team asked for. Before my main points, two small questions.
+[00:04:50] Sunita Rao (Saranvi Pharma, Head of Procurement): Is travel for your team included in the implementation fee? Your people will be at three sites for several weeks.
+[00:05:00] Ishaan Kapoor (Account Executive): Yes. Travel and stay for our team are included in the ₹32 lakh. There are no extra charges for site visits during the project.
+[00:05:12] Sunita Rao (Saranvi Pharma, Head of Procurement): Good. And if Priya's team asks for something that is not in the scope, how is it charged?
+[00:05:21] Meera Nair (Solutions Engineer): Small changes, like a new report or a different label layout, we do as part of the project. For anything larger, we write a short change note with a fixed price, and nothing starts until your side has agreed to it in writing.
+[00:05:40] Sunita Rao (Saranvi Pharma, Head of Procurement): Fixed price per change, agreed in writing. Good. One more before my main points. What support do we get after go-live, and at what hours?
+[00:05:52] Ishaan Kapoor (Account Executive): Temperature alerts and the alert system are watched around the clock. For everything else, support runs from seven in the morning to eleven at night, seven days a week, because your floor works those hours.
+[00:06:09] Meera Nair (Solutions Engineer): And during the first two weeks at each site, our team is on the floor in person, on every shift.
+[00:06:18] Sunita Rao (Saranvi Pharma, Head of Procurement): Is there a service level for the platform being available?
+[00:06:24] Ishaan Kapoor (Account Executive): Ninety-nine point five percent a month, measured and reported to you. If we miss it, you get a service credit on the next invoice. The details are in the service schedule.
+[00:06:39] Sunita Rao (Saranvi Pharma, Head of Procurement): I saw the schedule. I wanted to hear you say it. Thank you. Now my three main points.
+[00:06:48] Sunita Rao (Saranvi Pharma, Head of Procurement): First, price. We need a ten percent discount on the first-year licence. We're committing to three years, and we're giving you a reference customer in pharma distribution.
+[00:07:01] Sunita Rao (Saranvi Pharma, Head of Procurement): Second, payment terms. Your proposal asks for the annual licence in advance. We'd like quarterly billing, with sixty-day payment terms, which is our standard for all vendors.
+[00:07:14] Sunita Rao (Saranvi Pharma, Head of Procurement): Third, the contract. Our legal team has one comment on the liability clause. They want the cap set at twelve months of fees instead of the six months in your template.
+[00:07:28] Ishaan Kapoor (Account Executive): Thank you, that's very clear. Let me take them one by one.
+[00:07:35] Ishaan Kapoor (Account Executive): On the discount, ten percent on the first-year licence is more than I can approve today. I can offer eight percent on the first-year licence, given the three-year commitment and the reference.
+[00:07:50] Sunita Rao (Saranvi Pharma, Head of Procurement): Eight percent of ₹86 lakh is about ₹6.9 lakh. That brings the licence to roughly ₹79 lakh for year one.
+[00:08:00] Ishaan Kapoor (Account Executive): Correct. With implementation, year one for phase one becomes about ₹1.11 crore.
+[00:08:06] Anand Kulkarni (Saranvi Pharma, CFO): That's within what we planned. Sunita, what do you think?
+[00:08:12] Sunita Rao (Saranvi Pharma, Head of Procurement): I'd still prefer ten, but eight is acceptable if the payment terms work.
+[00:08:19] Ishaan Kapoor (Account Executive): On payment terms, quarterly billing is fine. Sixty days is longer than we can do. Could we meet at forty-five days?
+[00:08:29] Sunita Rao (Saranvi Pharma, Head of Procurement): Forty-five days with quarterly billing in advance. I can accept that.
+[00:08:35] Anand Kulkarni (Saranvi Pharma, CFO): Agreed from finance.
+[00:08:38] Ishaan Kapoor (Account Executive): And the liability cap at twelve months of fees is acceptable to us. Our legal team already confirmed that yesterday, expecting the question.
+[00:08:49] Sunita Rao (Saranvi Pharma, Head of Procurement): That's good news. Then the only open item for legal is the data clause, and Farah can speak to that.
+[00:08:59] Farah Sheikh (Saranvi Pharma, IT Manager): From IT, the security review is complete. Meera's answers covered everything. I only need the Mumbai and Hyderabad hosting regions written into the data processing clause.
+[00:09:12] Meera Nair (Solutions Engineer): That is already in the revised agreement we'll send today.
+[00:09:18] Farah Sheikh (Saranvi Pharma, IT Manager): Then I'm fine. And thank you for the thirty-day deletion clause. My auditors always ask about it.
+[00:09:26] Farah Sheikh (Saranvi Pharma, IT Manager): Could you also list your sub-processors in an annex? The cloud provider, the SMS and calling service, anyone else who touches our data.
+[00:09:37] Meera Nair (Solutions Engineer): There are three, and they're listed in annex two of the revised agreement, with where each one stores data. All three store it in India.
+[00:09:49] Farah Sheikh (Saranvi Pharma, IT Manager): Then my auditors will be happy twice.
+[00:09:54] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): How long do you keep the temperature records? Inspectors can ask for five years of history.
+[00:10:02] Meera Nair (Solutions Engineer): Seven years by default, and you can export them at any time, per room and per period.
+[00:10:11] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Seven is more than enough.
+[00:10:15] Farah Sheikh (Saranvi Pharma, IT Manager): One more IT item while I'm here. When someone leaves the company, my team disables them in Entra ID. Does that also remove their access to your system?
+[00:10:28] Meera Nair (Solutions Engineer): For office users, yes, at their next sign-in, because sign-in goes through Entra ID. For floor users with badges, the badge list comes from your HR export every night, so a deactivated badge stops working the next morning.
+[00:10:45] Farah Sheikh (Saranvi Pharma, IT Manager): Next morning is acceptable for floor badges. Our HR export runs at midnight anyway.
+[00:10:53] Sunita Rao (Saranvi Pharma, Head of Procurement): On phase two. Eighteen months is short for eight warehouses. We'd like the phase two price held for twenty-four months.
+[00:11:03] Ishaan Kapoor (Account Executive): I understand why. Could we meet at twenty-four months if phase two is confirmed for at least four sites within the first year?
+[00:11:14] Sunita Rao (Saranvi Pharma, Head of Procurement): That's reasonable. Priya, is four sites in the first year realistic?
+[00:11:20] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): If phase one goes as planned, yes. Goa and Hubballi would be first, then Surat and Nagpur.
+[00:11:29] Sunita Rao (Saranvi Pharma, Head of Procurement): Then twenty-four months, with four sites confirmed in the first year. Agreed.
+[00:11:35] Sunita Rao (Saranvi Pharma, Head of Procurement): And the implementation fee? Anand mentioned half at the start and half at the first go-live.
+[00:11:44] Ishaan Kapoor (Account Executive): Yes, that's how the order form reads. Half at kickoff, half when Pune is live.
+[00:11:51] Sunita Rao (Saranvi Pharma, Head of Procurement): Good.
+[00:11:53] Sunita Rao (Saranvi Pharma, Head of Procurement): Your people will be on our floors for weeks. Are they background-checked, and do they carry their own insurance?
+[00:12:03] Ishaan Kapoor (Account Executive): Yes to both. Everyone we send has a background check, and we carry professional indemnity and general liability insurance. The certificates go with the vendor documents today.
+[00:12:16] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): They'll also go through our safety induction before entering the floor. It's an hour at each site.
+[00:12:25] Meera Nair (Solutions Engineer): Built into the plan already. The first morning at each site is induction.
+[00:12:32] Sunita Rao (Saranvi Pharma, Head of Procurement): And if Priya's team wants extra training days after go-live, what's the day rate?
+[00:12:39] Ishaan Kapoor (Account Executive): ₹45,000 per trainer per day, and the first five extra days in year one are free.
+[00:12:47] Sunita Rao (Saranvi Pharma, Head of Procurement): Five free days. Put that in the order form too.
+[00:12:53] Sunita Rao (Saranvi Pharma, Head of Procurement): Two last points on the documents. If the order form and the master agreement disagree, which one wins?
+[00:13:02] Ishaan Kapoor (Account Executive): The order form, for anything specific to Saranvi.
+[00:13:07] Sunita Rao (Saranvi Pharma, Head of Procurement): Good, that's how our legal team prefers it. And the courts. Your template says Mumbai, our legal team prefers Pune.
+[00:13:17] Ishaan Kapoor (Account Executive): Pune is fine with us.
+[00:13:21] Sunita Rao (Saranvi Pharma, Head of Procurement): Pune, then. And all prices are before GST, I assume?
+[00:13:26] Ishaan Kapoor (Account Executive): Yes, GST is added at the applicable rate.
+[00:13:31] Sunita Rao (Saranvi Pharma, Head of Procurement): And the term starts on the date of the agreement and runs three years, I assume?
+[00:13:40] Ishaan Kapoor (Account Executive): From the kickoff in January, actually, so you don't pay for December. Three years from 4 January.
+[00:13:48] Sunita Rao (Saranvi Pharma, Head of Procurement): Even better.
+[00:13:51] Sunita Rao (Saranvi Pharma, Head of Procurement): And if Bhiwandi or Nashik go live late because of your team, is there anything for us there?
+[00:14:00] Ishaan Kapoor (Account Executive): The same principle. Each site's licence starts at that site's go-live, not before. So a later go-live means a later invoice.
+[00:14:10] Sunita Rao (Saranvi Pharma, Head of Procurement): Per site. Good, that's cleaner than penalties.
+[00:14:15] Sunita Rao (Saranvi Pharma, Head of Procurement): And the phase one prices, how long are they valid, in case our legal team takes longer than today?
+[00:14:24] Ishaan Kapoor (Account Executive): Until the end of the month, so there's no rush on your legal team.
+[00:14:32] Anand Kulkarni (Saranvi Pharma, CFO): They won't take longer. They've already read it twice.
+[00:14:37] Sunita Rao (Saranvi Pharma, Head of Procurement): One question on the later years. After year three, how much can the licence go up?
+[00:14:45] Ishaan Kapoor (Account Executive): We'd cap any increase at seven percent a year for years four and five, and we'll write that into the order form.
+[00:14:56] Sunita Rao (Saranvi Pharma, Head of Procurement): Seven percent cap, in writing. Good.
+[00:15:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Can I raise one operational point? In the proposal, the sensors are covered for one year. What happens after that?
+[00:15:10] Meera Nair (Solutions Engineer): The sensors are yours. The warranty is one year, and replacements after that are at a fixed price listed in the proposal. Batteries last about three years.
+[00:15:23] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Fine. And the escalation by phone call, is that included or charged per call?
+[00:15:30] Ishaan Kapoor (Account Executive): Included, with no per-call charge for alerts.
+[00:15:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good. On training, Nikhil also asked for short videos his supervisors can play at the start of a shift. Two or three minutes each, in Marathi and Hindi.
+[00:15:48] Meera Nair (Solutions Engineer): We have a set already in Hindi and English. We'll record the Marathi versions at Pune with your own supervisors on camera, if they're willing. People pay more attention to a face they know.
+[00:16:04] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): They'll be willing. Some of them will be very willing.
+[00:16:10] Meera Nair (Solutions Engineer): And laminated quick cards on each scanner holster, with the five screens a picker sees.
+[00:16:18] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good. The night shift will use those more than the videos.
+[00:16:24] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Nikhil also wants to buy sixty spare batteries. Is that through you, or directly?
+[00:16:31] Meera Nair (Solutions Engineer): Directly from your usual Zebra supplier is cheaper. The part number is in the hardware note from Thursday.
+[00:16:40] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Nikhil's last question. Will the trainers speak Marathi? Some of the older pickers are much more comfortable in it.
+[00:16:50] Meera Nair (Solutions Engineer): Two of the four trainers on your project are from Pune and Kolhapur, so yes. The other two speak Hindi.
+[00:17:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Perfect, he'll be glad.
+[00:17:03] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Can the three measures from the first call go into an annex to the agreement? Not as penalties, just so everyone remembers what we bought this for.
+[00:17:16] Ishaan Kapoor (Account Executive): Yes, as a success plan annex. From the first go-live, Rohan reports against it every month.
+[00:17:24] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good. Write-offs, alerts, recalls.
+[00:17:27] Meera Nair (Solutions Engineer): And for each site, the first two weeks after go-live are what we call hypercare. Our team is on every shift, and any issue on the floor gets an answer within the hour.
+[00:17:43] Sunita Rao (Saranvi Pharma, Head of Procurement): Sorry, one second. My son is asking whether the tree can have a hat next time.
+[00:17:51] Ishaan Kapoor (Account Executive): Tell him every great tree has a hat.
+[00:17:56] Sunita Rao (Saranvi Pharma, Head of Procurement): He says thank you. Where were we?
+[00:18:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): One more from me, about the data. Some of our item records have the wrong shelf life in Business Central. Will that cause trouble?
+[00:18:12] Meera Nair (Solutions Engineer): It would, so we check it before the load. In the first week we run a report of every item whose shelf life doesn't match what's printed on recent cartons, and your planning team corrects it in Business Central.
+[00:18:30] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): How many do you expect?
+[00:18:34] Meera Nair (Solutions Engineer): In a catalogue of thirty-eight thousand, usually a few hundred. It's a week's work for one person, and it also improves your planners' numbers.
+[00:18:45] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good.
+[00:18:47] Anand Kulkarni (Saranvi Pharma, CFO): Let me ask the question I always ask. What if the project slips? We're planning the summer around three sites going live.
+[00:18:58] Ishaan Kapoor (Account Executive): We commit to the dates in the project plan, and the first quarter's licence fee is only billed once Pune is live. If Pune slips because of us, you don't pay for that time.
+[00:19:14] Anand Kulkarni (Saranvi Pharma, CFO): That's fair. Put that in writing.
+[00:19:18] Ishaan Kapoor (Account Executive): It will be in the order form.
+[00:19:22] Anand Kulkarni (Saranvi Pharma, CFO): And the reference call. Thank you for setting it up yesterday. Their finance head was very candid.
+[00:19:31] Ishaan Kapoor (Account Executive): I'm glad it was useful. What did he tell you, if I may ask?
+[00:19:38] Anand Kulkarni (Saranvi Pharma, CFO): That the first two months were harder than expected, and that the write-offs came down anyway. He also said your team picks up the phone, which in my experience is rarer than it should be.
+[00:19:55] Meera Nair (Solutions Engineer): We'll take that as a target, then.
+[00:19:59] Anand Kulkarni (Saranvi Pharma, CFO): He also gave me one piece of advice. Don't let the old process run in parallel for too long, or people never switch.
+[00:20:10] Meera Nair (Solutions Engineer): He's right. One week in parallel, then the paper lists stop. We agree the date with Nikhil in advance, and we hold to it.
+[00:20:22] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Nikhil will agree with that. He's tired of the paper slips more than anyone.
+[00:20:29] Anand Kulkarni (Saranvi Pharma, CFO): A question I ask every new supplier. How long has your company been around, and how many people do you have?
+[00:20:40] Ishaan Kapoor (Account Executive): Eleven years, about three hundred and twenty people, with offices in Mumbai, Bengaluru and Pune. We'll share our last two audited financial statements with Sunita for the vendor file.
+[00:20:53] Sunita Rao (Saranvi Pharma, Head of Procurement): Please do. It's part of our vendor file for anything above fifty lakh.
+[00:21:00] Anand Kulkarni (Saranvi Pharma, CFO): And if your company is bought by someone else, what happens to our agreement?
+[00:21:08] Ishaan Kapoor (Account Executive): The agreement transfers on the same terms, and you can end it without a fee if the new owner changes the service. That clause is already in the standard agreement.
+[00:21:22] Anand Kulkarni (Saranvi Pharma, CFO): Good. I've been through one of those with another supplier. Never again without that clause.
+[00:21:30] Sunita Rao (Saranvi Pharma, Head of Procurement): Now, the paperwork on our side. For vendor registration, please send your GST certificate, your PAN, a cancelled cheque and the signed declaration on our vendor form.
+[00:21:43] Ishaan Kapoor (Account Executive): We'll send all four today.
+[00:21:46] Sunita Rao (Saranvi Pharma, Head of Procurement): Once those are in, procurement can raise the purchase order the same day.
+[00:21:53] Sunita Rao (Saranvi Pharma, Head of Procurement): And please make sure the invoicing entity on the order form is the same as the one on the GST certificate. It sounds obvious, but it's the most common reason our finance team returns an invoice.
+[00:22:10] Ishaan Kapoor (Account Executive): Noted. It's the same entity, our Mumbai office.
+[00:22:15] Anand Kulkarni (Saranvi Pharma, CFO): I'll be direct with you. We want to move forward with you rather than Ledgerline. Your cold-chain answer and the Business Central connector made the difference.
+[00:22:27] Ishaan Kapoor (Account Executive): Thank you, Anand. We appreciate that, and we'll make sure the rollout lives up to it.
+[00:22:36] Anand Kulkarni (Saranvi Pharma, CFO): For the record, you were not the cheapest. But you were the clearest about what happens when something goes wrong.
+[00:22:46] Ishaan Kapoor (Account Executive): We rarely are the cheapest. We'd rather be the ones you can call.
+[00:22:53] Anand Kulkarni (Saranvi Pharma, CFO): Send the quarterly payment schedule to my team as a table, with the dates. We plan cash a quarter ahead.
+[00:23:02] Ishaan Kapoor (Account Executive): It'll be in the order form as a table, with the dates.
+[00:23:09] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Nikhil asked me to pass on one more thing. He wants Meera on site at Bhiwandi for the first week.
+[00:23:19] Meera Nair (Solutions Engineer): I'll be there. I've already blocked the week.
+[00:23:24] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And he asked who on your side runs the project week to week.
+[00:23:31] Meera Nair (Solutions Engineer): I do, with a project lead for each site. There's a status call every Tuesday, thirty minutes, and a shared tracker that Priya's team can see at any time.
+[00:23:45] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Tuesday mornings are best for us. After the Monday stock count.
+[00:23:51] Meera Nair (Solutions Engineer): Tuesday mornings it is.
+[00:23:54] Anand Kulkarni (Saranvi Pharma, CFO): And who on your side do I call if something goes wrong at the level of the whole project?
+[00:24:04] Ishaan Kapoor (Account Executive): Me, first. And above me Kavya Iyer, who runs all our implementations in western India. I'll introduce her by email today.
+[00:24:14] Anand Kulkarni (Saranvi Pharma, CFO): Good. I like to know the name before I need it.
+[00:24:20] Anand Kulkarni (Saranvi Pharma, CFO): And what do you want from me personally during the project?
+[00:24:26] Ishaan Kapoor (Account Executive): Fifteen minutes at the kickoff, the monthly steering review, and a quick answer when something is stuck. Nothing else.
+[00:24:36] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Who from your side comes to the steering review?
+[00:24:41] Ishaan Kapoor (Account Executive): Meera and me during the rollout, and Rohan from the first go-live. You'll meet him at the kickoff.
+[00:24:50] Farah Sheikh (Saranvi Pharma, IT Manager): For the Entra ID setup, I'll create the app registration once your details arrive. Fifteen minutes on my side.
+[00:25:00] Ishaan Kapoor (Account Executive): So, to summarise. Eight percent discount on the first-year licence, quarterly billing in advance with forty-five-day payment terms, liability cap at twelve months of fees, a seven percent cap on increases after year three, Pune licence billing starts at go-live, and the hosting regions in the data clause.
+[00:25:21] Sunita Rao (Saranvi Pharma, Head of Procurement): That's my list too.
+[00:25:25] Anand Kulkarni (Saranvi Pharma, CFO): Legal will finish the review this afternoon, and I will countersign once they clear it.
+[00:25:33] Ishaan Kapoor (Account Executive): Then we'll send the revised order form and the agreement within the hour, along with the vendor registration documents.
+[00:25:42] Sunita Rao (Saranvi Pharma, Head of Procurement): Please copy me and our legal team on that email.
+[00:25:48] Ishaan Kapoor (Account Executive): Will do. Let's schedule a short final call at 6 pm today to confirm the paperwork and agree the kickoff.
+[00:25:58] Anand Kulkarni (Saranvi Pharma, CFO): Six works. If legal is done by then, I'll have the paperwork in hand.
+[00:26:05] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I'll keep the six o'clock slot for all of us.
+[00:26:11] Farah Sheikh (Saranvi Pharma, IT Manager): I'll join for the first ten minutes, then I have a change window in the data centre.
+[00:26:20] Meera Nair (Solutions Engineer): We'll keep the technical items at the start, then.
+[00:26:25] Farah Sheikh (Saranvi Pharma, IT Manager): My change window tonight is moving two network switches. If my camera freezes at six, that's why.
+[00:26:34] Anand Kulkarni (Saranvi Pharma, CFO): Before we close, Sunita, lunch is on me today. You've earned it.
+[00:26:40] Sunita Rao (Saranvi Pharma, Head of Procurement): I'll remember that you said it in front of witnesses.
+[00:26:46] Ishaan Kapoor (Account Executive): Thank you, everyone. This was a productive morning. Sunita, I hope the tree gets a bigger part next year.
+[00:26:56] Sunita Rao (Saranvi Pharma, Head of Procurement): He's already asking for two lines. Thank you. Talk at six.
+[00:27:02] Anand Kulkarni (Saranvi Pharma, CFO): Thanks, Ishaan. Thanks, Meera.

@@ -1,0 +1,18 @@
+[00:00:03] Kabir Sethi (Account Executive): Thanks for the time today, Nisha. Good to meet you too, Farah.
+[00:00:08] Nisha Pillai (COO): Happy to. We have thirty minutes, so let's be quick.
+[00:00:12] Kabir Sethi (Account Executive): Of course. What's driving the review of your dispatch planning?
+[00:00:17] Nisha Pillai (COO): Our dispatch planning is done manually on WhatsApp and spreadsheets, and it takes too long. Drivers wait two hours most mornings for their routes.
+[00:00:29] Nisha Pillai (COO): Last month we missed delivery windows for our two biggest retail customers, and one of them has warned us about penalties.
+[00:00:38] Farah Khan (Harbourline, Head of Procurement): From my side, we have set aside ₹18 lakh for this in the current budget.
+[00:00:45] Kabir Sethi (Account Executive): That helps. What has to be true for this to work for you?
+[00:00:49] Nisha Pillai (COO): We need routes ready by 6 a.m. every day, and the system must work on the drivers' Android phones without training.
+[00:01:00] Leo Das (IT Manager): And it has to read orders from our Tally exports, because we won't change the accounting system this year.
+[00:01:08] Nisha Pillai (COO): We need it live before 31 March 2027, ahead of the summer peak.
+[00:01:14] Kabir Sethi (Account Executive): Who else is involved in the decision?
+[00:01:18] Nisha Pillai (COO): I'm the final decision-maker, but Farah runs the vendor registration and a security review first.
+[00:01:25] Farah Khan (Harbourline, Head of Procurement): We are also evaluating RouteWise, so please be clear on pricing.
+[00:01:31] Kabir Sethi (Account Executive): Understood. I will send you a pilot plan for two depots by Friday, with pricing.
+[00:01:37] Leo Das (IT Manager): I will share a sample Tally export today so you can test the import.
+[00:01:42] Nisha Pillai (COO): Please put together a proposal once the pilot plan is agreed.
+[00:01:47] Kabir Sethi (Account Executive): Will do. Let's schedule a pilot review call on 18 December 2026 with Nisha, Farah and Leo.
+[00:01:54] Nisha Pillai (COO): That works. Thanks, Kabir.

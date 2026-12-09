@@ -1,0 +1,39 @@
+[00:00:05] Ananya Rao (Account Executive): Good morning Vikram, good morning Meera. Thanks for making time. I'm Ananya, I look after manufacturing clients at Northwind Advisory, and Rohit is our supply chain lead.
+[00:00:14] Rohit Menon (Solutions Consultant): Morning, everyone. Happy to be here.
+[00:00:18] Vikram Shah (Head of Operations): Morning. Meera runs finance control for us, so I asked her to join.
+[00:00:24] Meera Nair (Finance Controller): Hello. I have a hard stop at eleven, just so you know.
+[00:00:29] Ananya Rao (Account Executive): Noted, we'll keep it tight. Could you start by telling us what made you reach out after the webinar?
+[00:00:36] Vikram Shah (Head of Operations): Sure. We run three plants, in Pune, Nashik and Indore, and we sell through about twelve hundred distributors. Our demand forecasting is done manually in Excel, and it takes too long. It is about nine working days every month before we have a number anyone trusts.
+[00:01:02] Vikram Shah (Head of Operations): The bigger problem is what happens downstream. Last quarter we had stock-outs in fourteen districts, and at the same time we were throwing away expired stock in others. Each plant plans on its own sheet, so nobody sees the full picture.
+[00:01:25] Rohit Menon (Solutions Consultant): When a plant overproduces, who usually finds out first?
+[00:01:29] Vikram Shah (Head of Operations): Honestly, the distributors. They call the sales team, the sales team calls me, and by then it is too late.
+[00:01:38] Meera Nair (Finance Controller): From the finance side, write-offs on expired stock were close to two crore rupees last year. That number went to the board, and it is the reason this project exists.
+[00:01:52] Ananya Rao (Account Executive): That's a clear cost. What would a good outcome look like twelve months from now?
+[00:01:58] Vikram Shah (Head of Operations): We need one demand forecast that all three plants and the sales team work from. One number, updated every week, not a new spreadsheet every month.
+[00:02:10] Vikram Shah (Head of Operations): The solution must integrate with our SAP system and with the distributor management system, because nobody will type data in twice.
+[00:02:19] Rohit Menon (Solutions Consultant): Which SAP version are you on, and who owns the distributor system?
+[00:02:24] Vikram Shah (Head of Operations): SAP S/4HANA since last year. The distributor system is run by a partner, Sahyadri Infotech. They are slow, but they cooperate.
+[00:02:33] Rohit Menon (Solutions Consultant): That's helpful. In our experience the integration is usually the long pole, not the forecasting model.
+[00:02:40] Meera Nair (Finance Controller): Can I ask how long the rollout took for your other FMCG clients?
+[00:02:45] Rohit Menon (Solutions Consultant): For a three-plant setup, the first forecast in production took about ten weeks. Full adoption across sales took closer to five months.
+[00:02:55] Meera Nair (Finance Controller): Okay. On money, we have set aside about ₹40 lakh for this financial year, and that has to cover the consulting and any software.
+[00:03:06] Ananya Rao (Account Executive): Thank you for being upfront. Who approves spend at that level?
+[00:03:10] Meera Nair (Finance Controller): Our CFO, Suresh Iyer, gives the final sign-off on anything above twenty-five lakh. He was not able to join today.
+[00:03:18] Vikram Shah (Head of Operations): Timing matters too. We need the new process live before 31 March 2027, because annual planning for the new financial year starts in April.
+[00:03:29] Ananya Rao (Account Executive): Understood. Are you speaking with anyone else about this?
+[00:03:33] Vikram Shah (Head of Operations): Yes, we are also talking to Brightline Consulting. Their day rate is lower, I'll be honest.
+[00:03:40] Vikram Shah (Head of Operations): My concern is that the last consulting firm we used left us with a lot of slides and no adoption on the ground. I don't want that again.
+[00:03:51] Rohit Menon (Solutions Consultant): That's fair. We work from the plant floor up. The planners use the forecast in week one, even if it's rough, and we improve it with them rather than handing over a deck at the end.
+[00:04:04] Meera Nair (Finance Controller): One more thing. There is a reorganisation of the supply chain team in January, so that might delay the start by a few weeks.
+[00:04:14] Ananya Rao (Account Executive): Good to know early. Would it help if the first phase only needed the planners, not the new structure?
+[00:04:20] Vikram Shah (Head of Operations): Yes, that would help a lot. We're keen to get something moving before the year closes.
+[00:04:27] Meera Nair (Finance Controller): Does your team work with SAP partners directly, or do we have to manage that?
+[00:04:32] Rohit Menon (Solutions Consultant): We coordinate with them directly, with your IT team in copy.
+[00:04:37] Ananya Rao (Account Executive): Here's what I suggest. I will send you two case studies from FMCG clients by Wednesday. And we will prepare a short diagnostic plan for the first six weeks, so Suresh can see the phases and what each one costs.
+[00:04:52] Vikram Shah (Head of Operations): That works. I will share the last six months of sales and inventory data by Friday, with the plant codes masked.
+[00:05:01] Meera Nair (Finance Controller): And I'll send you our vendor registration form, because procurement will ask for it before any paperwork.
+[00:05:08] Ananya Rao (Account Executive): Perfect. Let's schedule a working session on 16 December 2026 with Suresh and the three plant heads, so we can walk through the diagnostic together.
+[00:05:18] Vikram Shah (Head of Operations): Yes, 16 December works. I'll make sure Suresh is in the room.
+[00:05:23] Meera Nair (Finance Controller): Send the invite to me as well, please.
+[00:05:26] Ananya Rao (Account Executive): Will do. Thank you both, this was very useful.
+[00:05:30] Vikram Shah (Head of Operations): Thank you. Talk soon.

@@ -1,0 +1,18 @@
+[00:00:03] Ishaan Kapoor (Account Executive): Thank you all for joining. Rhea, good to meet you.
+[00:00:08] Rhea Malhotra (VP Finance): Likewise. Tara has told me about the launch problems, so let's focus on numbers.
+[00:00:15] Ishaan Kapoor (Account Executive): We sent the case study and the pilot outline last week, as promised.
+[00:00:21] Arjun Bhatt (Merchandise Planning Manager): And we shared the sell-through data from both launches. Divya's team found the size gaps in three days.
+[00:00:30] Divya Menon (Solutions Consultant): The data shows about eighteen percent of launch stock was in the wrong stores.
+[00:00:37] Rhea Malhotra (VP Finance): That matches what we see in markdowns. We lose roughly ₹2 crore a year to end-of-season discounts.
+[00:00:46] Rhea Malhotra (VP Finance): I've approved ₹95 lakh for this project, including the pilot.
+[00:00:52] Rhea Malhotra (VP Finance): I am the final decision-maker on this purchase.
+[00:00:57] Karan Shah (Stridewell, IT Security Lead): Before anything is signed, we need a security review and single sign-on with our Azure AD.
+[00:01:06] Rhea Malhotra (VP Finance): Please send us a proposal by 8 January 2027, with pilot and full rollout priced separately.
+[00:01:14] Tara Fernandes (Director of Retail Operations): Lumen came in cheaper, so the pricing needs to be clear about what's included.
+[00:01:21] Rhea Malhotra (VP Finance): If the proposal works, we want to sign by 31 January 2027.
+[00:01:27] Arjun Bhatt (Merchandise Planning Manager): Realistically procurement may push the signature to February.
+[00:01:33] Rhea Malhotra (VP Finance): Procurement needs the vendor onboarding form and a signed NDA before the purchase order.
+[00:01:40] Ishaan Kapoor (Account Executive): Understood. I'll send the proposal and the NDA by 8 January 2027.
+[00:01:47] Karan Shah (Stridewell, IT Security Lead): I'll send our security questionnaire tomorrow.
+[00:01:52] Ishaan Kapoor (Account Executive): Let's schedule a proposal review call on 12 January 2027 with Rhea, Tara, Arjun and Karan.
+[00:01:59] Rhea Malhotra (VP Finance): Fine. Thanks, everyone.

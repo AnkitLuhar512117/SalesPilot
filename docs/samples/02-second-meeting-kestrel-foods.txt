@@ -1,0 +1,38 @@
+[00:00:04] Ananya Rao (Account Executive): Good afternoon, everyone. Suresh, thank you for joining. Vikram, Meera, good to see you again.
+[00:00:11] Suresh Iyer (CFO): Afternoon. I've read the diagnostic plan you sent, so we can skip the introductions.
+[00:00:17] Ananya Rao (Account Executive): Great. Quick check on last time first. We sent the two FMCG case studies on Wednesday, and Vikram, thank you for the six months of data.
+[00:00:26] Vikram Shah (Head of Operations): No problem. Rohit, did the plant codes come through masked properly?
+[00:00:30] Rohit Menon (Solutions Consultant): They did. We ran a quick baseline on it. Your current forecast misses actual demand by about thirty-eight percent at district level, which matches what you described.
+[00:00:42] Suresh Iyer (CFO): Thirty-eight percent. That explains the write-offs.
+[00:00:46] Meera Nair (Finance Controller): I also sent the vendor registration form on Monday. Did your team receive it?
+[00:00:50] Ananya Rao (Account Executive): Yes, it's filled in and with our finance team. You'll have it back this week.
+[00:00:55] Suresh Iyer (CFO): Let me be direct about where we are. I am the final decision-maker on this, and I will sign off once the board sees the numbers in January.
+[00:01:06] Suresh Iyer (CFO): After reading the diagnostic, we have approved a budget of ₹45 lakh, because we want the distributor module included in phase one.
+[00:01:16] Ananya Rao (Account Executive): That's helpful. So the distributor module moves into the first phase, not the second?
+[00:01:21] Suresh Iyer (CFO): Yes. Half our stock-outs start at the distributor end. Fixing only the plants would be fixing half the problem.
+[00:01:29] Vikram Shah (Head of Operations): We also need weekly forecast accuracy by plant on one dashboard, so the plant heads can see their own numbers every Monday.
+[00:01:37] Rohit Menon (Solutions Consultant): That's straightforward once the SAP feed is in. We'd put it in the first release.
+[00:01:42] Suresh Iyer (CFO): Good. Please put together a proposal with a fixed fee for phase one and a separate option for phase two.
+[00:01:50] Ananya Rao (Account Executive): Of course. Anything you need to see in it beyond scope and fees?
+[00:01:54] Suresh Iyer (CFO): Named people on your side, and how you measure adoption. That was the failure last time.
+[00:02:00] Meera Nair (Finance Controller): And our procurement team will need a security review and a purchase order before any work starts. The security questionnaire is about forty questions.
+[00:02:10] Rohit Menon (Solutions Consultant): We'll handle the security review. We've done the same questionnaire format for two other manufacturers.
+[00:02:16] Meera Nair (Finance Controller): On terms, we normally ask for payment terms of sixty days from invoice. I'd like that reflected from the start.
+[00:02:24] Ananya Rao (Account Executive): Understood, I'll check with our finance team and come back to you.
+[00:02:28] Suresh Iyer (CFO): On timing, we need to sign by 20 January 2027, so the team can start on 1 February and still be live before the financial year ends.
+[00:02:38] Ananya Rao (Account Executive): And the January reorganisation Meera mentioned last time, is that still happening?
+[00:02:43] Vikram Shah (Head of Operations): It is, but the planners are not affected, so it shouldn't touch phase one.
+[00:02:48] Ananya Rao (Account Executive): And where are you with the other firm you were speaking to?
+[00:02:52] Vikram Shah (Head of Operations): We've dropped Brightline from the shortlist. Their plan had no answer for the distributor side.
+[00:02:58] Suresh Iyer (CFO): My only concern now is change management on the plant floor. Planners have used their own sheets for ten years.
+[00:03:06] Rohit Menon (Solutions Consultant): That's why we put a planner from each plant in the core team from week one, and we keep their sheet running in parallel for the first month.
+[00:03:15] Suresh Iyer (CFO): Good. Put that in writing in the proposal.
+[00:03:19] Ananya Rao (Account Executive): Will do. So, actions from our side: I will send the proposal by 23 December 2026, with phase one at a fixed fee and phase two as an option.
+[00:03:30] Rohit Menon (Solutions Consultant): And we will prepare the answers to the security questionnaire within five working days of receiving it.
+[00:03:36] Meera Nair (Finance Controller): I will send the security questionnaire and our standard contract template today.
+[00:03:41] Vikram Shah (Head of Operations): I will introduce you to the plant heads in Nashik and Indore this week, so they're not surprised.
+[00:03:47] Ananya Rao (Account Executive): Thank you. Let's schedule a proposal review call on 6 January 2027 with Suresh, Meera and someone from procurement.
+[00:03:56] Suresh Iyer (CFO): Six January is fine. Keep it to forty-five minutes.
+[00:04:00] Meera Nair (Finance Controller): I'll bring Kavita Desai from procurement.
+[00:04:04] Ananya Rao (Account Executive): Perfect. Thank you all.
+[00:04:07] Suresh Iyer (CFO): Thank you. We'll speak in January.

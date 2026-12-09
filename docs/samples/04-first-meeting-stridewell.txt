@@ -1,0 +1,24 @@
+[00:00:04] Ishaan Kapoor (Account Executive): Thanks for making time, Tara and Arjun. I have Divya with me, who leads our retail planning work.
+[00:00:10] Tara Fernandes (Director of Retail Operations): Happy to. We've had a rough launch season, so the timing is good.
+[00:00:16] Ishaan Kapoor (Account Executive): Tell us what happened.
+[00:00:20] Tara Fernandes (Director of Retail Operations): Our last running shoe launch sold out in two hours in Mumbai, while our Delhi stores still had four hundred pairs left a week later.
+[00:00:31] Arjun Bhatt (Merchandise Planning Manager): Allocation is done by hand in spreadsheets, and it takes my team three days before every launch. We end up guessing sizes store by store.
+[00:00:43] Tara Fernandes (Director of Retail Operations): The bigger problem is markdowns. We sold too much of the last collection at forty percent off because it was in the wrong stores.
+[00:00:54] Divya Menon (Solutions Consultant): How many stores are we talking about?
+[00:00:57] Arjun Bhatt (Merchandise Planning Manager): One hundred and forty stores across India, plus the website.
+[00:01:03] Divya Menon (Solutions Consultant): What would a good result look like for you?
+[00:01:07] Tara Fernandes (Director of Retail Operations): We need store-level allocation by size, updated every day during a launch week.
+[00:01:15] Arjun Bhatt (Merchandise Planning Manager): And it must read stock and sales from SAP S/4HANA, because that's where everything lives.
+[00:01:23] Tara Fernandes (Director of Retail Operations): We need this live before the festive season, by 1 September 2027.
+[00:01:30] Ishaan Kapoor (Account Executive): Is there a budget set aside for this?
+[00:01:34] Arjun Bhatt (Merchandise Planning Manager): We have ₹90 lakh set aside for planning tools this financial year.
+[00:01:40] Ishaan Kapoor (Account Executive): And who makes the final call?
+[00:01:44] Tara Fernandes (Director of Retail Operations): Rhea Malhotra, our VP Finance, signs off anything above ₹50 lakh. I'll recommend, but she decides.
+[00:01:53] Tara Fernandes (Director of Retail Operations): To be open, we're also talking to Lumen Retail Analytics.
+[00:01:59] Arjun Bhatt (Merchandise Planning Manager): One concern: our last planning tool failed because store managers ignored its suggestions.
+[00:02:07] Divya Menon (Solutions Consultant): That's common. We train store managers in the first month and track whether they follow the plan.
+[00:02:15] Ishaan Kapoor (Account Executive): I'll send you a case study from a footwear retailer and a pilot outline by 18 December 2026.
+[00:02:23] Arjun Bhatt (Merchandise Planning Manager): I'll share sell-through data from our last two launches by Friday.
+[00:02:29] Tara Fernandes (Director of Retail Operations): No problem on the data side, Arjun has it ready.
+[00:02:34] Ishaan Kapoor (Account Executive): Let's schedule a data review on 22 December 2026 with Rhea, so she hears it first hand.
+[00:02:41] Tara Fernandes (Director of Retail Operations): That works. I'll invite Rhea.

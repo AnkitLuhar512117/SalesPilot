@@ -1,0 +1,183 @@
+[00:00:04] Ishaan Kapoor (Account Executive): Good morning, everyone. Thank you for making the time on a Monday morning. Can you all hear me clearly?
+[00:00:13] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Yes, loud and clear. Good morning, Ishaan.
+[00:00:18] Ishaan Kapoor (Account Executive): Great. Priya, I hear Pune finally has some winter. It was nineteen degrees when I landed last night.
+[00:00:27] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): It's lovely right now. Enjoy it, it lasts about three weeks.
+[00:00:33] Ishaan Kapoor (Account Executive): I'll make the most of it. I have Meera Nair with me. She leads our solutions team and has set up most of our warehouse projects in Maharashtra and Gujarat.
+[00:00:47] Meera Nair (Solutions Engineer): Hello, everyone. Nice to meet you. I'm looking forward to understanding how your warehouses run.
+[00:00:55] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Likewise. Let me introduce my side. I'm Priya, I head supply chain at Saranvi. Nikhil runs warehouse operations and is joining from our Bhiwandi hub, and Farah is our IT manager, here with me at the Pune office.
+[00:01:12] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Good morning. Apologies in advance if you hear forklifts in the background, the morning dispatch is going out.
+[00:01:21] Farah Sheikh (Saranvi Pharma, IT Manager): Hi, everyone. I'm two doors away from Priya, so if you hear an echo, that's us.
+[00:01:30] Ishaan Kapoor (Account Executive): No problem at all, Nikhil. Forklifts are the sound of a working business. How long is your drive out to Bhiwandi, by the way?
+[00:01:41] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): About an hour and twenty minutes from Thane on a good day. On a bad day I get through two podcasts.
+[00:01:52] Ishaan Kapoor (Account Executive): That's dedication. So, a quick plan for the next thirty minutes. We would like to understand how Saranvi works today, what made you reach out, and what a good outcome looks like. We won't do a demo today. At the end, let's agree whether a deeper session makes sense.
+[00:02:14] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That works for us.
+[00:02:17] Ishaan Kapoor (Account Executive): Before we dive in, may I ask how you came across us?
+[00:02:23] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Farah heard your team speak at a supply chain meetup in Pune in the summer, about cold rooms. She kept the card.
+[00:02:34] Farah Sheikh (Saranvi Pharma, IT Manager): I keep everyone's card. This time it was useful.
+[00:02:40] Ishaan Kapoor (Account Executive): I'm glad you did. Meera remembers that meetup, it rained so hard the projector stopped working.
+[00:02:48] Meera Nair (Solutions Engineer): We did the last twenty minutes on a whiteboard.
+[00:02:53] Ishaan Kapoor (Account Executive): Priya, could you start with a short picture of the business?
+[00:02:59] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Sure. Saranvi distributes medicines and medical supplies. We serve about six thousand five hundred pharmacies and one hundred and eighty hospitals across Maharashtra, Gujarat, Goa and Karnataka.
+[00:03:12] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): We run eleven warehouses. Three of them have cold rooms, in Pune, Bhiwandi and Nashik, for vaccines, insulin and some biologics.
+[00:03:23] Ishaan Kapoor (Account Executive): How long has Saranvi been around?
+[00:03:27] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our chairman started it in 1994 as a single depot in Pune. The other ten warehouses came over the last fifteen years, mostly as we opened new regions, and two through acquisitions.
+[00:03:42] Meera Nair (Solutions Engineer): Two acquisitions usually means two ways of working. Do all eleven sites run the same way today?
+[00:03:50] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Mostly. The two acquired sites in Goa and Hubballi still have some of their old habits, but they're on the same Business Central company as everyone else.
+[00:04:03] Meera Nair (Solutions Engineer): How many products do you carry?
+[00:04:07] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Around thirty-eight thousand SKUs across all sites. Bhiwandi alone ships about nine thousand order lines a day.
+[00:04:16] Meera Nair (Solutions Engineer): And how many people work on the floor at Bhiwandi?
+[00:04:22] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): About one hundred and ten pickers and packers over two shifts, plus a small night team for receiving.
+[00:04:31] Meera Nair (Solutions Engineer): Is that permanent staff, or partly through an agency?
+[00:04:36] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): About sixty percent permanent. The rest come through two agencies, and in the festive season we add another thirty people for six or eight weeks. Agency staff change often, so we are always training someone new.
+[00:04:53] Meera Nair (Solutions Engineer): That's useful to know. It changes how we would plan the training.
+[00:04:59] Ishaan Kapoor (Account Executive): How do orders reach you?
+[00:05:03] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Three ways. The larger pharmacy chains and the hospitals send orders electronically. Independent pharmacies mostly order through our sales reps, who use a small ordering app on their phones. And there is still a fair share by phone and WhatsApp, which our order desk types into Business Central.
+[00:05:25] Ishaan Kapoor (Account Executive): And how quickly do you deliver?
+[00:05:29] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Same day for orders before eleven in the morning within city limits, next day for everything else. For hospitals, emergency orders go out within four hours.
+[00:05:41] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Those four-hour orders are what keep my supervisors on their toes.
+[00:05:47] Meera Nair (Solutions Engineer): How does replenishment work between the central stock and the regional warehouses?
+[00:05:54] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our planning team in Pune looks at the sales for each warehouse every week and works out what to send where. They work mostly in Excel, with exports from Business Central. Stock moves between sites on our own trucks twice a week.
+[00:06:13] Meera Nair (Solutions Engineer): And does the season change the picture much?
+[00:06:18] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): A lot. In the monsoon, anti-infectives and fever medicines go up sharply. In winter it's respiratory products. And just before the festive season, the pharmacies stock up on everything at once.
+[00:06:32] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): The monsoon is our busiest time on the floor. Bhiwandi does almost twelve thousand lines a day at the peak.
+[00:06:42] Ishaan Kapoor (Account Executive): So the planners are working from weekly numbers in a season that changes every few weeks.
+[00:06:51] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Exactly. And once stock has gone to Goa, bringing it back costs a truck and two days, so mostly we leave it there and hope it sells.
+[00:07:03] Ishaan Kapoor (Account Executive): That's a sizeable operation. What made you reach out to us now?
+[00:07:10] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Two things, honestly. The first is expiry. Last financial year we wrote off ₹6.8 crore of expired stock. That number reached our management committee, and I was asked to bring it down.
+[00:07:25] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Expiry write-offs are the problem that keeps coming back every quarter.
+[00:07:31] Ishaan Kapoor (Account Executive): That's a big number. Do you know where most of it comes from?
+[00:07:38] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Partly. Farah's team pulled a report last month. A large share comes from a few hundred SKUs that sit too long in the wrong warehouse.
+[00:07:50] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): And part of it is on the floor. Our pickers are supposed to pick the batch that expires first, but the system only knows the bin, not the batch. So in practice they pick whatever is nearest.
+[00:08:07] Meera Nair (Solutions Engineer): So the batch information isn't in the system at pick time at all?
+[00:08:14] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Not reliably. We note batches on paper slips at receiving and re-enter them by hand at the end of the shift. If the shift is busy, the entry happens the next morning.
+[00:08:29] Meera Nair (Solutions Engineer): Understood. That's very common, and it is usually where most of the expiry loss starts.
+[00:08:37] Meera Nair (Solutions Engineer): Can I ask how returns work? In pharma distribution, near-expiry returns from pharmacies are often a big part of the picture.
+[00:08:47] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): You're right. Pharmacies can return goods up to three months before expiry, and we issue a credit note. Some manufacturers take those goods back from us with full credit, some give partial credit, and a few give nothing at all. So the same batch can cost us twice.
+[00:09:09] Meera Nair (Solutions Engineer): Do you know which manufacturers give you full credit?
+[00:09:14] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our commercial team knows it by heart, but it isn't in any system. It sits in a spreadsheet that one person looks after.
+[00:09:26] Ishaan Kapoor (Account Executive): That's worth remembering, it matters later. You said there were two things. What's the second?
+[00:09:33] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Cold chain. Our temperature loggers in the cold rooms are downloaded once a week with a USB cable. If a compressor trips on a weekend night, we find out on Monday morning.
+[00:09:48] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): That is exactly what happened at Nashik. A compressor tripped, nobody knew for nine hours, and we lost insulin worth ₹42 lakh.
+[00:09:59] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Catching temperature excursions in time is something we are struggling with across all three cold rooms.
+[00:10:07] Ishaan Kapoor (Account Executive): I'm sorry to hear about Nashik. Was any of it recovered through insurance?
+[00:10:14] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Only part of it. The insurer asked for the full temperature record and the exact time the compressor stopped. We had the record, but nobody could say when someone should have noticed. It took four months to settle.
+[00:10:32] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): And the manufacturer asked us for a written explanation as well. I wrote three versions of that letter.
+[00:10:41] Meera Nair (Solutions Engineer): How big are the cold rooms, roughly?
+[00:10:45] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Pune and Bhiwandi have about forty pallet positions each. Nashik is smaller, about twenty-five. All three are set to two to eight degrees.
+[00:10:57] Meera Nair (Solutions Engineer): And the loggers, are they standalone units?
+[00:11:01] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Yes. Six loggers per room, each with a USB port. One of my supervisors goes room to room every Monday with a laptop.
+[00:11:12] Meera Nair (Solutions Engineer): Do the cold rooms have any alarms today?
+[00:11:17] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): There is a local buzzer. It works if somebody is standing next to it. At three in the morning nobody is.
+[00:11:28] Ishaan Kapoor (Account Executive): And from a compliance angle, what does a temperature excursion mean for you?
+[00:11:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Every excursion needs an investigation report for the manufacturer and for our quality team. Today those reports take days, because someone pieces together the logger data by hand.
+[00:11:48] Ishaan Kapoor (Account Executive): How many excursions did you have last year?
+[00:11:53] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Eleven that needed a full report. Most were short, a door left open during loading. Two were serious, including Nashik.
+[00:12:03] Meera Nair (Solutions Engineer): Let me ask about recalls as well, since you deal with batches. When a manufacturer recalls a batch, how do you trace where it went?
+[00:12:15] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That is the third headache, really. Tracing which pharmacies received a recalled batch takes us about two days by hand. The manufacturers and the regulator expect it within a few hours.
+[00:12:29] Ishaan Kapoor (Account Executive): How many recalls do you handle in a year?
+[00:12:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Fourteen last year. Most are small, a few hundred units. But each one takes the same effort, whatever the size.
+[00:12:45] Meera Nair (Solutions Engineer): Do you run mock recalls, the practice exercises some manufacturers ask for?
+[00:12:51] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Twice a year, for our two largest manufacturers. Each one keeps three people busy for most of a day. Last time we found the pharmacies for ninety-four percent of the units within the day, and the rest took until the following afternoon.
+[00:13:10] Meera Nair (Solutions Engineer): That's honest work, and a lot of it. With carton-level scanning at dispatch, a mock recall becomes a report you can run while the auditor is still in the room.
+[00:13:24] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our quality manager, Dr. Kavita Menon, will enjoy hearing that. She runs those exercises.
+[00:13:32] Ishaan Kapoor (Account Executive): We'd be happy to meet her as well, whenever it suits.
+[00:13:38] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): She'll want to join a later session. Quality has the strongest opinions in the building.
+[00:13:46] Farah Sheikh (Saranvi Pharma, IT Manager): Today someone searches invoices in Business Central and matches them with the paper batch slips. It takes hours, and people make mistakes.
+[00:13:57] Ishaan Kapoor (Account Executive): Farah, let's talk about systems. What do you run today?
+[00:14:02] Farah Sheikh (Saranvi Pharma, IT Manager): Microsoft Dynamics 365 Business Central for finance, purchasing and sales orders. Receiving uses a small barcode app we built in-house. Picking is driven by printed pick lists.
+[00:14:15] Meera Nair (Solutions Engineer): Who built the barcode app?
+[00:14:19] Farah Sheikh (Saranvi Pharma, IT Manager): A developer who has since left the company. It still works, but nobody on my team likes touching it. Every time we change one screen, something else stops working.
+[00:14:33] Meera Nair (Solutions Engineer): That's an honest answer. Who looks after Business Central for you?
+[00:14:39] Farah Sheikh (Saranvi Pharma, IT Manager): A partner here in Pune does the upgrades and the bigger changes. My team of six handles everything else, including the scanners and the network at all eleven sites.
+[00:14:52] Farah Sheikh (Saranvi Pharma, IT Manager): The handheld scanners are Zebra TC26 devices on Android. We have about two hundred and forty of them across the sites.
+[00:15:03] Meera Nair (Solutions Engineer): Good, those devices work well with our mobile app. How does data flow into Business Central today?
+[00:15:11] Farah Sheikh (Saranvi Pharma, IT Manager): Mostly through nightly imports. A few things are typed in directly.
+[00:15:18] Meera Nair (Solutions Engineer): And the network at the sites, is there Wi-Fi across the whole floor?
+[00:15:25] Farah Sheikh (Saranvi Pharma, IT Manager): Pune and Bhiwandi are covered end to end. The smaller sites are patchy at the far racks, and the cold rooms block the signal completely. The scanners keep working offline and catch up when they're back in range.
+[00:15:42] Meera Nair (Solutions Engineer): Good, our app works the same way, so that fits.
+[00:15:48] Meera Nair (Solutions Engineer): When do most of the trucks from the manufacturers arrive?
+[00:15:54] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Between eight at night and four in the morning. The city rules keep large trucks out during the day, so receiving is almost entirely a night job.
+[00:16:06] Meera Nair (Solutions Engineer): So the night team is where batch capture starts. That's where the training has to be best.
+[00:16:15] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Yes. And that's the team nobody visits.
+[00:16:20] Ishaan Kapoor (Account Executive): Then we'll make sure we visit them. Meera has done a few three-in-the-morning site visits in her time.
+[00:16:29] Meera Nair (Solutions Engineer): More than a few. The tea is always better at night.
+[00:16:35] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): That's true at Bhiwandi as well. The night canteen has the best chai on the site.
+[00:16:43] Meera Nair (Solutions Engineer): Do most of your manufacturers print a 2D barcode with the batch and expiry on the cartons?
+[00:16:52] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): The large ones do. Maybe seventy percent of what we receive. The smaller manufacturers print the batch and expiry only as text.
+[00:17:03] Meera Nair (Solutions Engineer): That's typical. For the seventy percent, the scanner reads batch and expiry in one scan. For the rest, the receiver picks the batch from a short list or types it once, and from then on everything is scanned.
+[00:17:20] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Once at receiving is fine. Today we write it twice, once on paper and once in the system.
+[00:17:29] Ishaan Kapoor (Account Executive): If you were to choose a new system, what would it have to do on day one?
+[00:17:38] Farah Sheikh (Saranvi Pharma, IT Manager): It must integrate with Business Central in both directions, for stock and batch data.
+[00:17:45] Farah Sheikh (Saranvi Pharma, IT Manager): It has to run on the Zebra scanners we already own. We are not buying new hardware for two hundred and forty people.
+[00:17:57] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And it must track batch and expiry for every pallet and every carton, from receiving to dispatch.
+[00:18:05] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): From the floor side, it must tell the picker which batch to take, in the language they read. Half of my team prefers Marathi or Hindi screens.
+[00:18:18] Farah Sheikh (Saranvi Pharma, IT Manager): One more from IT. Patient-related data is not involved, but our policy is that the system has to keep all business data in India.
+[00:18:30] Meera Nair (Solutions Engineer): All of that is in line with how we work. Our platform is hosted in the Mumbai cloud region, the mobile app supports English, Hindi and Marathi, and we integrate with Business Central through its standard APIs.
+[00:18:47] Farah Sheikh (Saranvi Pharma, IT Manager): Would our Business Central partner be involved?
+[00:18:51] Meera Nair (Solutions Engineer): Only for a short review of the setup. The connector uses the standard APIs, so nothing changes in your Business Central code. We usually do one call with the partner in the first week.
+[00:19:07] Farah Sheikh (Saranvi Pharma, IT Manager): Good. They charge by the hour, so a short review is the right size.
+[00:19:14] Meera Nair (Solutions Engineer): For cold rooms we use wireless temperature sensors with a small gateway per room. Readings arrive every two minutes, and an alert goes to the people you choose by app, SMS and a phone call if nobody acknowledges it.
+[00:19:32] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): A phone call at three in the morning would have saved that insulin.
+[00:19:39] Meera Nair (Solutions Engineer): That is usually the moment people remember. For recalls, because every carton is linked to a batch at dispatch, the trace becomes a search that takes a minute instead of two days.
+[00:19:54] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That would change a lot for us.
+[00:19:59] Ishaan Kapoor (Account Executive): Priya, if we fast-forward a year, what would good look like for you?
+[00:20:06] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Three things I could show the management committee. Write-offs down by at least a third. Every temperature alert answered within fifteen minutes, day or night. And a recall traced in under two hours.
+[00:20:21] Ishaan Kapoor (Account Executive): Those are clear. Nikhil, Farah, anything you'd add?
+[00:20:26] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): For me, a picker who joins on Monday should pick the right batch on Tuesday, without a supervisor standing next to them.
+[00:20:37] Farah Sheikh (Saranvi Pharma, IT Manager): For IT, fewer things to look after, not more. If this replaces the old barcode app, I'm happy.
+[00:20:46] Meera Nair (Solutions Engineer): It would. Receiving, putaway, picking and dispatch all run in the same app, on the same scanners.
+[00:20:55] Ishaan Kapoor (Account Executive): Priya, how do you think about timing?
+[00:20:59] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our target is to have the three cold-chain warehouses live by 31 March 2027, before the summer heat. The other eight can follow in the next financial year.
+[00:21:12] Ishaan Kapoor (Account Executive): That is a reasonable plan. Meera, what does that mean for the project?
+[00:21:19] Meera Nair (Solutions Engineer): Typically about six weeks per site once the integration is in place, and the integration itself takes four to five weeks. Three cold-chain sites by the end of March is realistic if we start in January.
+[00:21:36] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): How much of my team's time will it take? We cannot stop dispatch.
+[00:21:43] Meera Nair (Solutions Engineer): We never stop dispatch. We set up one zone at a time, usually over a weekend, and run the old process in parallel for a week.
+[00:21:55] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): My one concern is the floor team. The last scanner rollout went badly because nobody trained the night shift.
+[00:22:05] Meera Nair (Solutions Engineer): That's fair. We train every shift on its own hours, including nights, and we leave two super-users per shift. Our team stays on site for the first two weeks at each warehouse.
+[00:22:20] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): That is better than last time.
+[00:22:24] Meera Nair (Solutions Engineer): And the screens are mostly pictures and large numbers. A new picker scans the bin, scans the carton, and the scanner tells them if it's the right batch. There is very little to read.
+[00:22:40] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): My supervisors will like that. Half the training today is explaining our own printed lists.
+[00:22:48] Ishaan Kapoor (Account Executive): Meera, could you say a word about how a rollout like this went somewhere similar?
+[00:22:55] Meera Nair (Solutions Engineer): Of course. Last year we set up a medical distributor in Gujarat with seven warehouses, two with cold rooms. Their first site took eight weeks, because we learned a lot about their floor. The next ones took five each, because their own super-users helped train the others.
+[00:23:17] Meera Nair (Solutions Engineer): The thing they'd tell you is to clean up the bin locations before go-live. A messy bin plan is the one thing a new system can't fix by itself.
+[00:23:30] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Our bin plan at Bhiwandi is good. Pune, less so. We changed the racking last year and never relabelled half of it.
+[00:23:41] Meera Nair (Solutions Engineer): Then we'd plan a relabelling weekend at Pune before anything else. It also gets the team used to scanning.
+[00:23:51] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Meera, how many of your projects are in pharma?
+[00:23:56] Meera Nair (Solutions Engineer): About a third. The rest are food, cosmetics and a few electronics distributors. Pharma is where batch and cold chain matter most, so it's where we've built the most.
+[00:24:10] Ishaan Kapoor (Account Executive): Can I ask how decisions like this are made at Saranvi?
+[00:24:16] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I own the recommendation. Anand Kulkarni, our CFO, gives the final sign-off on any project above ₹50 lakh.
+[00:24:25] Ishaan Kapoor (Account Executive): That's helpful. Has a budget been set for this yet?
+[00:24:31] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Not yet. Anand wants to see a business case first, and I would rather not guess a number today.
+[00:24:40] Ishaan Kapoor (Account Executive): Apart from Anand, who else would be involved?
+[00:24:45] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Sunita Rao runs purchasing and handles the commercial side. Farah's team looks at security. And Nikhil and I have to be convinced on the floor process, otherwise I won't recommend anything.
+[00:25:00] Ishaan Kapoor (Account Executive): Understood. We can help with the business case. Most of it will come from the write-off figures and the cold-chain losses you mentioned.
+[00:25:11] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): To be transparent, we are also evaluating Ledgerline WMS. They showed us their product two weeks ago.
+[00:25:19] Ishaan Kapoor (Account Executive): Thank you for telling us. What did your team think?
+[00:25:25] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): The screens looked fine. The cold-chain part was weaker, they wanted us to buy sensors from another company and connect them ourselves.
+[00:25:36] Farah Sheikh (Saranvi Pharma, IT Manager): From IT, the integration with Business Central was a custom project for them, not a standard connector.
+[00:25:45] Meera Nair (Solutions Engineer): Can I ask one more thing about their session? Did they show the picking on a scanner, or on a laptop?
+[00:25:55] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): On a laptop, with a video of a scanner. We didn't hold one in our hands.
+[00:26:03] Meera Nair (Solutions Engineer): Then at the deep-dive we'll show it live on a TC26, and when we visit Bhiwandi your supervisors can try it on real cartons.
+[00:26:15] Ishaan Kapoor (Account Executive): That is useful to know. We will make sure our session addresses both points directly.
+[00:26:23] Farah Sheikh (Saranvi Pharma, IT Manager): On security, our IT policy needs a security review before any cloud system goes live. We will need your security documentation and a data-flow diagram.
+[00:26:35] Meera Nair (Solutions Engineer): Of course. We will send our security pack and a data-flow diagram for your setup.
+[00:26:43] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Ishaan, one practical question. How do you charge?
+[00:26:48] Ishaan Kapoor (Account Executive): We charge per warehouse per year, with a one-time implementation fee. Sensors are bought once. I'd rather give you real numbers after we understand the sites better, so the figures reflect your actual setup.
+[00:27:03] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That's fine.
+[00:27:06] Ishaan Kapoor (Account Executive): Then here is my suggestion. Let's schedule a technical deep-dive on 3 December 2026 at 3 pm, with Farah and Nikhil for the integration and the floor process.
+[00:27:19] Ishaan Kapoor (Account Executive): And if Anand can join for the last fifteen minutes, we can talk about the business case and the commercials.
+[00:27:29] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The 3rd works for me. I will invite Anand for the last part of the call.
+[00:27:37] Farah Sheikh (Saranvi Pharma, IT Manager): I will send the Business Central API details and our current data export today.
+[00:27:45] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I will share last year's write-off report and the recall log with you by Wednesday.
+[00:27:53] Meera Nair (Solutions Engineer): We will send a draft integration plan and a sample batch-wise pick list before the call, so Nikhil can show it to his supervisors.
+[00:28:04] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): If you can, make the sample in Marathi. My supervisors will take it more seriously.
+[00:28:12] Meera Nair (Solutions Engineer): Happily. Marathi it is.
+[00:28:15] Ishaan Kapoor (Account Executive): Anything else we should know before Thursday?
+[00:28:20] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Only that Anand will ask about payback. Come with a clear view of how the write-offs come down.
+[00:28:29] Ishaan Kapoor (Account Executive): Noted. We will bring a simple model based on your own numbers.
+[00:28:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And add the returns credit to it. If you can show which batches we could have sent back to the manufacturer in time, Anand will pay attention.
+[00:28:48] Meera Nair (Solutions Engineer): That's a good idea. The recall log and the write-off report together should show it.
+[00:28:56] Ishaan Kapoor (Account Executive): Thank you, Priya, Nikhil, Farah. This was very useful. You'll get a summary and the calendar invitation from me today.
+[00:29:06] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Thank you both. Speak on Thursday.
+[00:29:10] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Thanks. Bye. The dispatch is calling me.
+[00:29:15] Farah Sheikh (Saranvi Pharma, IT Manager): Bye, everyone.

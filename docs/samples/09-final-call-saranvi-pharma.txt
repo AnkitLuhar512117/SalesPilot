@@ -1,0 +1,181 @@
+[00:00:04] Ishaan Kapoor (Account Executive): Good evening, everyone. Thank you for coming back on a Saturday evening.
+[00:00:10] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good evening. We wanted to close this out before the weekend.
+[00:00:16] Ishaan Kapoor (Account Executive): How was the afternoon?
+[00:00:20] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Long. Legal had four people on it, and they read every page twice. But it's done, as you'll hear.
+[00:00:29] Ishaan Kapoor (Account Executive): Then thank them from us. Priya, I hear there's a birthday in your family tonight?
+[00:00:37] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): My daughter turns twelve. Dinner is at eight, so this call has a hard stop, I'm afraid.
+[00:00:46] Ishaan Kapoor (Account Executive): Then we'll be done well before eight. Happy birthday to her.
+[00:00:52] Sunita Rao (Saranvi Pharma, Head of Procurement): I'm in the car, so forgive the noise. The traffic on the Pune bypass is the usual Saturday.
+[00:01:01] Anand Kulkarni (Saranvi Pharma, CFO): Good evening.
+[00:01:03] Sunita Rao (Saranvi Pharma, Head of Procurement): Hello again.
+[00:01:06] Farah Sheikh (Saranvi Pharma, IT Manager): Hi, I have about ten minutes, then I need to drop for the change window.
+[00:01:14] Ishaan Kapoor (Account Executive): Then let's start with you, Farah. Did the revised data clause look right?
+[00:01:21] Farah Sheikh (Saranvi Pharma, IT Manager): It did. Mumbai for primary storage, Hyderabad for backups, both named. IT has no open points.
+[00:01:29] Meera Nair (Solutions Engineer): Thanks, Farah. For the integration, can we have a Business Central sandbox and a service account in the first week of January?
+[00:01:40] Farah Sheikh (Saranvi Pharma, IT Manager): Yes. I'll create the sandbox on Monday, and the service account by Wednesday. The credentials go through our secure portal, not by email.
+[00:01:51] Meera Nair (Solutions Engineer): Perfect, that's how we prefer it.
+[00:01:55] Meera Nair (Solutions Engineer): And the app on the scanners. Do you push apps through a device management tool today?
+[00:02:03] Farah Sheikh (Saranvi Pharma, IT Manager): Yes, all two hundred and forty scanners are enrolled. We push the app from there, so nobody installs anything on the floor.
+[00:02:14] Meera Nair (Solutions Engineer): Then we'll send you the app package and the settings file in the first week. You push it to the Pune scanners only, as a first group.
+[00:02:27] Farah Sheikh (Saranvi Pharma, IT Manager): Pune only, first. Good.
+[00:02:30] Farah Sheikh (Saranvi Pharma, IT Manager): And the data load files. Which format do you want the item master and the bin list in?
+[00:02:39] Meera Nair (Solutions Engineer): Whatever Business Central exports. We read its standard export, so your team doesn't build anything. For the bin list, a spreadsheet with one row per bin is enough.
+[00:02:52] Farah Sheikh (Saranvi Pharma, IT Manager): The bin list for Pune is in three different spreadsheets today. Nikhil's team will merge them.
+[00:03:01] Meera Nair (Solutions Engineer): If it helps, send all three and we'll merge them. We've seen worse.
+[00:03:08] Farah Sheikh (Saranvi Pharma, IT Manager): One more thing for your team. The sensor gateways use mobile SIMs, so my network team doesn't touch them. But the scanners at Pune are on a separate Wi-Fi network for handhelds. Send me the addresses the app talks to, and we'll open them on the firewall.
+[00:03:29] Meera Nair (Solutions Engineer): I'll send the list on Monday. It's a short one, four addresses, all in the Mumbai region.
+[00:03:38] Farah Sheikh (Saranvi Pharma, IT Manager): Who should my team contact on your side for IT, day to day?
+[00:03:45] Meera Nair (Solutions Engineer): Our integration lead, Arjun Pillai. He'll be in the kickoff invitation, and he's the one who'll be in your sandbox.
+[00:03:55] Farah Sheikh (Saranvi Pharma, IT Manager): Good, one name is easier. Then I'll drop off. Congratulations, everyone, and see you at the kickoff.
+[00:04:03] Ishaan Kapoor (Account Executive): Thank you, Farah. Have a good change window.
+[00:04:08] Ishaan Kapoor (Account Executive): Anand, Sunita, where did we land on the paperwork?
+[00:04:14] Anand Kulkarni (Saranvi Pharma, CFO): We have signed the agreement this afternoon, and procurement has released the purchase order.
+[00:04:21] Sunita Rao (Saranvi Pharma, Head of Procurement): The purchase order number is SPD/PO/2026/4471. You'll have the PDF in your inbox in a few minutes. Vendor registration is complete as well.
+[00:04:32] Ishaan Kapoor (Account Executive): That's wonderful news. Thank you, Anand, Sunita, Priya. On behalf of our whole team, we're grateful for the trust.
+[00:04:42] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Thank you for making it easy. This was one of our smoother vendor selections.
+[00:04:49] Anand Kulkarni (Saranvi Pharma, CFO): And one of the faster ones. Three weeks from the first call. Legal tells me that's a record for anything above a crore.
+[00:05:00] Sunita Rao (Saranvi Pharma, Head of Procurement): Mostly because your documents arrived complete. You'd be surprised how rare that is.
+[00:05:07] Ishaan Kapoor (Account Executive): We'll pass that on to our back office. They'll be very pleased.
+[00:05:14] Ishaan Kapoor (Account Executive): Anand, could you send us the countersigned copy for our records?
+[00:05:20] Anand Kulkarni (Saranvi Pharma, CFO): Legal sent it to you twenty minutes ago, with Sunita copied.
+[00:05:26] Ishaan Kapoor (Account Executive): Got it, thank you. Our legal team will file it tonight.
+[00:05:32] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Our internal newsletter will want a photo at the kickoff. Please wear something other than black, Ishaan.
+[00:05:41] Ishaan Kapoor (Account Executive): I'll ask Meera to choose for me.
+[00:05:46] Meera Nair (Solutions Engineer): Something orange. It shows up well next to the racks.
+[00:05:51] Ishaan Kapoor (Account Executive): Let's use the time to make sure January starts well. Meera, could you take us through the first month?
+[00:06:01] Meera Nair (Solutions Engineer): Sure. Week one, from 4 January, is the integration setup with Farah's team and the data load for Pune. We also install the cold-room sensors and the gateway in Pune that week.
+[00:06:16] Meera Nair (Solutions Engineer): Week two, we configure the Pune warehouse: bins, zones, the batch-wise pick lists in Marathi, Hindi and English, and the alert escalation lists.
+[00:06:27] Meera Nair (Solutions Engineer): Weeks three and four are training on every shift, including nights, and two weeks of running alongside your current process before Pune goes fully live.
+[00:06:39] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Is the plan for Pune, Bhiwandi and Nashik still comfortable before the summer?
+[00:06:46] Meera Nair (Solutions Engineer): Yes. Pune live in mid-February, Bhiwandi in mid-March, Nashik by the end of March. There's a week of buffer in the plan, and Nikhil's Holi week is already moved.
+[00:07:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good. What do you want from us for the data load?
+[00:07:06] Meera Nair (Solutions Engineer): Four things. The item master from Business Central, the bin locations for Pune, the opening stock by batch on the day we load, and the manufacturers' return terms from your commercial team's spreadsheet.
+[00:07:21] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The opening stock by batch will be the hard part. Today we only know it from the slips.
+[00:07:30] Meera Nair (Solutions Engineer): That's normal. We do a counted load: your team scans every carton in one zone at a time over two weekends, and the system builds the batch picture as they go. Nikhil's supervisors lead it, and two of our people help.
+[00:07:49] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Two weekends at Pune is fine. I'll let Nikhil know.
+[00:07:55] Meera Nair (Solutions Engineer): And the sensors are separate from Business Central, so they can go live in the first week. You'd have phone alerts in the Pune cold room before anything else changes.
+[00:08:09] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That's a nice early win. The quality team will notice.
+[00:08:15] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Who installs the sensors, your people or ours?
+[00:08:20] Meera Nair (Solutions Engineer): Ours, with one of your maintenance staff alongside, so they know where everything is. A cold room takes about half a day. We'd do Pune on a weekday morning, when the room is least busy.
+[00:08:36] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Mornings are quiet in the cold room. The vaccine orders go out after lunch.
+[00:08:43] Meera Nair (Solutions Engineer): One thing for Dr. Menon before then: the grace period for each room and who is on each escalation list. There's a short form for it.
+[00:08:56] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): She'll have it filled in within a day. She's been waiting for this for two years.
+[00:09:04] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Can the excursion report go straight to the manufacturer?
+[00:09:09] Meera Nair (Solutions Engineer): It can, once Dr. Menon closes it. We'd keep that step with her, so nothing leaves without her review.
+[00:09:19] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Good. She'd insist on it anyway.
+[00:09:23] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Dr. Menon asked to see the excursion report template at the kickoff. She has opinions about fonts.
+[00:09:32] Meera Nair (Solutions Engineer): We'll bring it, and she can change the layout. It's her report.
+[00:09:38] Meera Nair (Solutions Engineer): For Bhiwandi and Nashik the pattern repeats. Bhiwandi starts the week after Pune is stable, with the relabelling done in advance, and Nashik follows with a smaller team because the site is smaller.
+[00:09:54] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And the return-window list? Our commercial team will ask on Monday when they get it.
+[00:10:01] Meera Nair (Solutions Engineer): As soon as Pune has batches in the system, so in the second half of February for Pune stock. It covers all three sites once Nashik is live.
+[00:10:15] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I'll tell them the end of February, so we don't promise more than we can show.
+[00:10:23] Rohan Desai (Customer Success Lead): If I may, I'm Rohan Desai. I lead customer success and will be your contact after go-live. Ishaan asked me to join so you know who to call.
+[00:10:36] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Welcome, Rohan. Who do we call before go-live?
+[00:10:41] Rohan Desai (Customer Success Lead): Meera for anything about the project, and me for anything else. From go-live, I hold a monthly review with you on the numbers we agreed.
+[00:10:53] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Rohan, how long have you been doing this?
+[00:10:58] Rohan Desai (Customer Success Lead): Nine years, the last four with this team. Before that I ran a warehouse for a medical distributor in Nagpur, so I've stood on your side of the scanner.
+[00:11:12] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That helps. Nikhil will test you on it.
+[00:11:17] Rohan Desai (Customer Success Lead): I'd expect nothing less.
+[00:11:20] Rohan Desai (Customer Success Lead): Twice a year we also bring our customers' warehouse heads together for a day, to compare notes. Nikhil would be very welcome.
+[00:11:31] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): He'll go if there's food.
+[00:11:34] Anand Kulkarni (Saranvi Pharma, CFO): Which numbers?
+[00:11:37] Rohan Desai (Customer Success Lead): Three, if you agree. The monthly expiry write-off, the number of temperature alerts and how fast each was acknowledged, and the time to trace a recalled batch.
+[00:11:50] Anand Kulkarni (Saranvi Pharma, CFO): I'd add a fourth. The value of near-expiry stock transferred to where it sold. That's the one our management committee will ask about.
+[00:12:01] Rohan Desai (Customer Success Lead): Noted, that's a good one. We'll report all four from the first month.
+[00:12:08] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And a fifth, from my side. The credit we recovered from manufacturers through the return-window list.
+[00:12:16] Rohan Desai (Customer Success Lead): Five, then. Where do you get today's figures, so we have a baseline?
+[00:12:23] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The write-off and the recall log you already have. For alerts there's nothing to compare, since we only had the buzzer. The return credit, our commercial team can give you last year's total.
+[00:12:39] Rohan Desai (Customer Success Lead): That's enough to start. In the first review, we'll agree the baseline together, so nobody argues about it later.
+[00:12:48] Anand Kulkarni (Saranvi Pharma, CFO): That is exactly the argument I'd like to avoid in six months.
+[00:12:55] Anand Kulkarni (Saranvi Pharma, CFO): For the monthly review, send me the figures in a spreadsheet as well as the slides. My team will want to check them against our own books.
+[00:13:07] Rohan Desai (Customer Success Lead): Of course. A spreadsheet with every figure and how it was calculated.
+[00:13:14] Rohan Desai (Customer Success Lead): For the review itself, would the second Wednesday of each month work? The month's figures are closed by then.
+[00:13:24] Anand Kulkarni (Saranvi Pharma, CFO): Second Wednesday works. Afternoons are bad for me, as Ishaan knows, so mornings please.
+[00:13:31] Rohan Desai (Customer Success Lead): Mornings, noted.
+[00:13:33] Rohan Desai (Customer Success Lead): The first review will be short. We agree the baseline for each of the five figures, and how each is measured. From the second review we show the month against the baseline.
+[00:13:48] Anand Kulkarni (Saranvi Pharma, CFO): Good. And put the definitions in writing, so the numbers mean the same thing in a year.
+[00:13:57] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): How does support work day to day? If a supervisor at Nashik has a question at eleven at night, who do they call?
+[00:14:08] Rohan Desai (Customer Success Lead): There's one phone number and one support portal. From seven in the morning to eleven at night, a person answers in English, Hindi or Marathi. Temperature alerts are watched around the clock.
+[00:14:23] Rohan Desai (Customer Success Lead): And each site has a named person on my team who knows your setup, so your supervisors don't have to explain everything from the beginning.
+[00:14:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That last part matters more than people think.
+[00:14:40] Rohan Desai (Customer Success Lead): In the first month I'd like to visit each site once, to meet the supervisors in person. A face makes the phone calls easier later.
+[00:14:52] Rohan Desai (Customer Success Lead): One form from me as well: the escalation contacts for each site, names and phone numbers.
+[00:15:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I'll send them with the super-user names on Friday.
+[00:15:06] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Hello, everyone, sorry I'm late. The last truck left Bhiwandi ten minutes ago. Did I miss the good news?
+[00:15:15] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): You did. It's done, Nikhil. We start in January.
+[00:15:21] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Wonderful. Then my supervisors can stop asking me every morning.
+[00:15:26] Ishaan Kapoor (Account Executive): Nikhil, how was the dispatch today?
+[00:15:31] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): Busy. Saturday is always the hospitals stocking up for Sunday. Forty-one trucks out.
+[00:15:38] Meera Nair (Solutions Engineer): Nikhil, we were just talking about the counted load at Pune. Two weekends, one zone at a time, your supervisors leading it.
+[00:15:48] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): That works. I'll send two names per shift for Pune by Friday, for the super-users.
+[00:15:56] Meera Nair (Solutions Engineer): Thank you. We'll train the super-users a week before everyone else.
+[00:16:02] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): For the Bhiwandi relabelling, the two weekends after Pune goes live suit us best. The floor is quieter then.
+[00:16:12] Meera Nair (Solutions Engineer): Those go in the plan, and the label stock arrives a week before.
+[00:16:19] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): And for Bhiwandi, can the super-users from Pune come and help in March? They'll be the experts by then.
+[00:16:28] Meera Nair (Solutions Engineer): That's the best way to do it. Peers teach better than we do.
+[00:16:35] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): I'd like to tell the teams on Monday. Is there anything we should or shouldn't say?
+[00:16:44] Meera Nair (Solutions Engineer): Tell them what changes for them, in their words. No more paper slips, the scanner tells you which batch, and the phone rings if a cold room gets warm. And that nobody's job is going away.
+[00:17:00] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Nobody's job is going away. That's true, and I'll say it first.
+[00:17:07] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): I'd like to record a short message in Marathi for the floor teams. They listen to me more than to a circular from head office.
+[00:17:19] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Please do. The circular goes out anyway, for the record.
+[00:17:25] Anand Kulkarni (Saranvi Pharma, CFO): What happens if the first Monday at Pune goes badly?
+[00:17:30] Meera Nair (Solutions Engineer): Then the paper process is still there for that week, and we switch back zone by zone while we fix it. We've never had to switch a whole site back, but the plan exists.
+[00:17:46] Anand Kulkarni (Saranvi Pharma, CFO): I like that the plan exists more than I like the promise.
+[00:17:53] Anand Kulkarni (Saranvi Pharma, CFO): When I explain this to our management committee next week, I'll start with Nashik. Everyone remembers that weekend.
+[00:18:02] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): I remember it best. I still have the compressor's serial number in my phone.
+[00:18:09] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And then show them the ten percent case, not the forty.
+[00:18:16] Anand Kulkarni (Saranvi Pharma, CFO): Always the ten.
+[00:18:18] Anand Kulkarni (Saranvi Pharma, CFO): And our statutory auditors will ask about the stock count next year, if we stop the yearly count.
+[00:18:27] Meera Nair (Solutions Engineer): We'll walk them through the daily counts when they visit. Most auditors accept it after one full cycle, with the yearly count kept for the first year.
+[00:18:40] Anand Kulkarni (Saranvi Pharma, CFO): Keep the yearly count for the first year, then. I'd rather not argue with auditors.
+[00:18:48] Sunita Rao (Saranvi Pharma, Head of Procurement): One small point from my side. Please send invoices to our accounts payable address with the purchase order number on every invoice, otherwise they bounce.
+[00:19:00] Ishaan Kapoor (Account Executive): Understood. We'll set that up in our billing system on Monday.
+[00:19:06] Sunita Rao (Saranvi Pharma, Head of Procurement): And the first invoice, as agreed, only once Pune is live.
+[00:19:13] Ishaan Kapoor (Account Executive): Correct, that's in the order form.
+[00:19:17] Sunita Rao (Saranvi Pharma, Head of Procurement): Also, we deduct tax at source on your invoices as usual, so the payment will be the invoice amount less TDS. Please don't chase the difference, our finance team gets that call every month.
+[00:19:32] Ishaan Kapoor (Account Executive): Understood. Our finance team knows, but I'll remind them.
+[00:19:38] Sunita Rao (Saranvi Pharma, Head of Procurement): And for the vendor file, the insurance certificates and your audited statements both arrived this afternoon. The file is complete.
+[00:19:48] Ishaan Kapoor (Account Executive): Thank you for turning it around on a Saturday.
+[00:19:53] Sunita Rao (Saranvi Pharma, Head of Procurement): It helps that it all came in one email.
+[00:19:58] Sunita Rao (Saranvi Pharma, Head of Procurement): And three months before the end of year three, please remind us about the renewal. I'd rather not find out from an invoice.
+[00:20:10] Ishaan Kapoor (Account Executive): Rohan's team sends a renewal note ninety days before, with the usage for the year.
+[00:20:17] Sunita Rao (Saranvi Pharma, Head of Procurement): Then I'm done. The PDF should be with you now.
+[00:20:23] Ishaan Kapoor (Account Executive): It just arrived. Thank you, Sunita.
+[00:20:27] Anand Kulkarni (Saranvi Pharma, CFO): One more thing from me. I'd like a short steering review every month during the rollout, thirty minutes, with Priya and me.
+[00:20:38] Ishaan Kapoor (Account Executive): Of course. I'll send a recurring invitation for the first Monday of each month.
+[00:20:45] Anand Kulkarni (Saranvi Pharma, CFO): Mornings, please. My afternoons disappear.
+[00:20:49] Ishaan Kapoor (Account Executive): Ten in the morning, then.
+[00:20:53] Anand Kulkarni (Saranvi Pharma, CFO): And when do we start talking about Goa and Hubballi?
+[00:20:59] Ishaan Kapoor (Account Executive): Once Nashik is stable, around the start of your new financial year. Rohan and I will come with a plan based on what we learned at the first three sites.
+[00:21:13] Anand Kulkarni (Saranvi Pharma, CFO): Good. I'll keep room for it in next year's plan.
+[00:21:18] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Can we hold the formal kickoff before the year-end holidays, so the teams know the plan before they go on leave?
+[00:21:29] Ishaan Kapoor (Account Executive): Yes. Let's schedule the kickoff meeting on 9 December 2026 at 11 am, at your Pune office, with Nikhil, Farah and the Pune warehouse manager.
+[00:21:41] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): The 9th is good. I'll book the large meeting room and invite the Pune team.
+[00:21:49] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): I'll bring the Pune warehouse manager and two of my supervisors. They should hear it first-hand.
+[00:21:57] Meera Nair (Solutions Engineer): We'll bring the detailed project plan, the data checklist for Farah and the training calendar.
+[00:22:05] Rohan Desai (Customer Success Lead): And I'll bring the draft of the monthly review report, so you can tell us early if anything is missing.
+[00:22:15] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): What would the kickoff agenda look like? I'll put it in the invitation.
+[00:22:22] Meera Nair (Solutions Engineer): An hour and a half. Fifteen minutes on why we're doing this, from you and Anand. Then the plan for Pune week by week, who does what on both sides, and the data checklist. Then we go down to the floor.
+[00:22:40] Anand Kulkarni (Saranvi Pharma, CFO): I'll say a few words at the start. Five minutes, not fifteen.
+[00:22:47] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And I'll take the other ten.
+[00:22:51] Ishaan Kapoor (Account Executive): And we'd like to bring sweets for the floor teams, if that's alright.
+[00:22:58] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): They'll never forgive you if you don't.
+[00:23:03] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): One request for the kickoff. Keep the slides short. The floor team will switch off after ten minutes of slides.
+[00:23:13] Meera Nair (Solutions Engineer): Fifteen minutes of slides, then we go down to the floor and show the scanner on a real carton.
+[00:23:22] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): That they'll remember.
+[00:23:25] Nikhil Joshi (Saranvi Pharma, Warehouse Operations Manager): And when you come to Bhiwandi, the vada pav outside our gate is the best in the district. I'll take you.
+[00:23:35] Meera Nair (Solutions Engineer): I'm holding you to that.
+[00:23:39] Ishaan Kapoor (Account Executive): Let me sum up who does what before we go. Farah, the sandbox on Monday and the service account by Wednesday. Nikhil, the super-user names by Friday. Sunita, the purchase order is with us. Meera, the firewall list and the app package. Rohan, the review report draft. And I'll send the kickoff invitation and the monthly steering invitations tonight.
+[00:24:05] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): And from me, the announcement to the teams on Monday.
+[00:24:11] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): One thing for later, not now. Our insulin vans have no temperature monitoring either. Is that something you do?
+[00:24:20] Meera Nair (Solutions Engineer): We do, with the same sensors and a small tracker in each van. It would be a separate conversation, after Nashik.
+[00:24:31] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): After Nashik, then. I'm writing it down so I don't forget.
+[00:24:37] Meera Nair (Solutions Engineer): One last thing about the holidays. Our team is off in the last week of December, but Arjun is on call if anything comes up in the sandbox setup.
+[00:24:51] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): We'll be quiet that week too. Half of Pune goes to Goa.
+[00:24:57] Anand Kulkarni (Saranvi Pharma, CFO): Good. That's all from me. Thank you, everyone. Let's make this work.
+[00:25:04] Ishaan Kapoor (Account Executive): Thank you, Anand. And thank you all for being so open with us over the last week. Most of what's in the plan came from what you told us on the first call. The night shift, the bin labels, the return credit. That's why it fits.
+[00:25:25] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): That first call was when I thought this could work. You asked how returns work before we brought them up.
+[00:25:35] Sunita Rao (Saranvi Pharma, Head of Procurement): Thank you. I'll email it now, in case the first one got lost.
+[00:25:42] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): Thank you, Ishaan, Meera, Rohan. See you on the 9th in Pune.
+[00:25:48] Ishaan Kapoor (Account Executive): Thank you all. Have a good weekend, and enjoy the cold while it lasts.
+[00:25:56] Priya Raghavan (Saranvi Pharma, Head of Supply Chain): We will. And I'm ahead of schedule for the birthday dinner. Good night, everyone.
