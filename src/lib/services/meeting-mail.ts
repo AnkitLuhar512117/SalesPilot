@@ -58,7 +58,7 @@ export async function mailAttendees(
     const subject = change.kind === "rescheduled" ? `Moved: ${plan.title} — now ${timeIn(plan.scheduledAt, theirs)}` : `Cancelled: ${plan.title}`;
     const lines = change.kind === "rescheduled"
       ? [`Hi ${first},`, `${from?.name ?? "Your contact"} has moved “${plan.title}” with ${plan.accountName}. The calendar invitation attached updates your calendar.`]
-      : [`Hi ${first},`, `${from?.name ?? "Your contact"} has cancelled “${plan.title}” with ${plan.accountName}. The attachment removes it from your calendar.`];
+      : [`Hi ${first},`, `${from?.name ?? "Your contact"} has cancelled “${plan.title}” with ${plan.accountName}. Your mail app can remove it from your calendar.`];
     const body = layout(change.kind === "rescheduled" ? "Meeting moved" : "Meeting cancelled", [...lines, "Reply to this email to reach them directly."], undefined, details);
     const sent = await sendMail({ to: person.email, subject, ...body, replyTo: from?.email, calendar: { method: change.kind === "cancelled" ? "CANCEL" : "REQUEST", content: ics } }, `plan.${change.kind}`);
     if (sent) emailed++;

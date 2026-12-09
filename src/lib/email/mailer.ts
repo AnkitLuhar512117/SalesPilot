@@ -3,7 +3,7 @@
  * Sent through the SMTP account in .env.local. Customer follow-ups are never sent from here: people send those themselves.
  * Messages carry links and names only, never transcript text or CRM values.
  */
-import type { Transporter } from "nodemailer";
+import type { SendMailOptions, Transporter } from "nodemailer";
 import { config } from "../config";
 import { logger } from "../observability/logger";
 
@@ -85,6 +85,19 @@ ${footer(site)}</div>`;
   return { text, html };
 }
 
+/**
+ * What is handed to the mail server. No email carries an attachment: a calendar invitation goes inside the message
+ * as a text/calendar part (mail apps show it with Accept / Remove), not as an .ics file. Nodemailer's own `icalEvent`
+ * option is not used because it adds the same event a second time as an attachment.
+ */
+export function transportMessage(mail: OutgoingMail, from: string): SendMailOptions {
+  return {
+    from, to: mail.to, subject: mail.subject, text: mail.text, html: mail.html,
+    ...(mail.replyTo ? { replyTo: mail.replyTo } : {}),
+    ...(mail.calendar ? { alternatives: [{ contentType: `text/calendar; charset=utf-8; method=${mail.calendar.method}`, content: mail.calendar.content }] } : {}),
+  };
+}
+
 /** Returns whether the message was handed to the mail server. Failures are logged without addresses and never thrown. */
 export async function sendMail(mail: OutgoingMail, kind: string): Promise<boolean> {
   if (testOutbox) {
@@ -94,11 +107,7 @@ export async function sendMail(mail: OutgoingMail, kind: string): Promise<boolea
   if (!mailConfigured()) return false;
   try {
     const c = config();
-    await (await transport()).sendMail({
-      from: `SalesPilot <${c.SMTP_FROM || c.SMTP_USER}>`, to: mail.to, subject: mail.subject, text: mail.text, html: mail.html,
-      ...(mail.replyTo ? { replyTo: mail.replyTo } : {}),
-      ...(mail.calendar ? { icalEvent: { method: mail.calendar.method, filename: "invite.ics", content: mail.calendar.content } } : {}),
-    });
+    await (await transport()).sendMail(transportMessage(mail, `SalesPilot <${c.SMTP_FROM || c.SMTP_USER}>`));
     logger.info("mail.sent", { kind });
     return true;
   } catch (error) {

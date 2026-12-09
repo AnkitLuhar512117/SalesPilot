@@ -4,7 +4,8 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sendContactMessage } from "../src/lib/contact/service";
 import type { Database } from "../src/lib/db/client";
 import type { VerifiedFact } from "../src/lib/domain/types";
-import { captureMailForTests, layout, sendMail } from "../src/lib/email/mailer";
+import nodemailer from "nodemailer";
+import { captureMailForTests, layout, sendMail, transportMessage } from "../src/lib/email/mailer";
 import { inviteDescription, meetingWhy } from "../src/lib/integrations/google-calendar";
 import { nextPurpose } from "../src/lib/services/next-meeting";
 import { parseTranscript } from "../src/lib/transcripts/parse";
@@ -80,11 +81,20 @@ describe("email footer", () => {
     expect(mail.html).toContain("EVERY CALL");
   });
 
-  it("sends emails without attachments", async () => {
+  it("sends no attachment with any email, a calendar invitation included", async () => {
     setEnv({ APP_URL: "https://salespilot.example.app" });
-    const outbox = captureMailForTests();
-    await sendMail({ to: "a@example.com", subject: "Hi", ...layout("Hi", ["Body"]) }, "test");
-    expect(outbox[0]).not.toHaveProperty("attachments");
+    // Build the exact message the mail server would receive, without sending it.
+    const compose = nodemailer.createTransport({ streamTransport: true, buffer: true });
+    const ics = ["BEGIN:VCALENDAR", "METHOD:REQUEST", "BEGIN:VEVENT", "UID:test@salespilot", "SUMMARY:Migration scoping call", "END:VEVENT", "END:VCALENDAR"].join(String.fromCharCode(13, 10));
+    for (const calendar of [undefined, { method: "REQUEST" as const, content: ics }, { method: "CANCEL" as const, content: ics.replace("REQUEST", "CANCEL") }]) {
+      const mail = { to: "a@example.com", subject: "Hi", ...layout("Hi", ["Body"]), ...(calendar ? { calendar } : {}) };
+      const raw = (await compose.sendMail(transportMessage(mail, "SalesPilot <team@salespilot.example>"))).message.toString();
+      expect(raw).not.toMatch(/Content-Disposition:\s*attachment/i);
+      expect(raw).not.toMatch(/filename=/i);
+      expect(raw).not.toContain("multipart/mixed");
+      expect(raw).not.toContain("image/png");
+      if (calendar) expect(raw).toContain(`Content-Type: text/calendar; charset=utf-8; method=${calendar.method}`);
+    }
   });
 });
 
