@@ -3,8 +3,6 @@
  * Sent through the SMTP account in .env.local. Customer follow-ups are never sent from here: people send those themselves.
  * Messages carry links and names only, never transcript text or CRM values.
  */
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import type { Transporter } from "nodemailer";
 import { config } from "../config";
 import { logger } from "../observability/logger";
@@ -15,8 +13,6 @@ export interface OutgoingMail {
   replyTo?: string;
   /** A calendar invitation, update or cancellation that mail apps show with Accept / Remove buttons. */
   calendar?: { method: "REQUEST" | "CANCEL"; content: string };
-  /** Set by sendMail: the SalesPilot banner, attached to every message once the site has its public address. */
-  attachments?: Array<{ filename: string; content: Buffer; contentType: string }>;
 }
 
 let testOutbox: OutgoingMail[] | null = null;
@@ -42,7 +38,7 @@ async function transport(): Promise<Transporter> {
 
 const escape = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!);
 
-/** The one line under the banner, the same as the home page's headline. */
+/** The one line in the footer card, the same as the home page's headline. */
 const TAGLINE = "Turn every client call into a CRM you can trust.";
 
 /** The site's public address, without a trailing slash, or null when none is set. */
@@ -89,48 +85,18 @@ ${footer(site)}</div>`;
   return { text, html };
 }
 
-let banner: Promise<Buffer | null> | undefined;
-let bannerFor = "";
-/** The banner picture: from the project's files where they are there, otherwise from the site itself. */
-async function loadBanner(site: string): Promise<Buffer | null> {
-  try {
-    return await readFile(join(process.cwd(), "public", "email", "banner.png"));
-  } catch { /* not bundled with the server code: fetch it from the site */ }
-  try {
-    const response = await fetch(`${site}/email/banner.png`, { signal: AbortSignal.timeout(4000) });
-    if (response.ok && response.headers.get("content-type")?.startsWith("image/png")) return Buffer.from(await response.arrayBuffer());
-  } catch { /* unreachable: send without it */ }
-  return null;
-}
-
-/**
- * The SalesPilot banner (public/email/banner.png, drawn by `npm run email:banner`) as an attachment. Only once the site
- * has its public https address, because the banner prints it. A missing banner never stops an email: it goes without.
- */
-export async function bannerAttachment(): Promise<{ filename: string; content: Buffer; contentType: string } | null> {
-  const site = siteAddress();
-  if (!site?.startsWith("https://")) return null;
-  if (bannerFor !== site || !banner) { bannerFor = site; banner = loadBanner(site); }
-  const bytes = await banner;
-  if (!bytes) { banner = undefined; return null; }
-  return { filename: "salespilot.png", content: bytes, contentType: "image/png" };
-}
-
 /** Returns whether the message was handed to the mail server. Failures are logged without addresses and never thrown. */
 export async function sendMail(mail: OutgoingMail, kind: string): Promise<boolean> {
-  if (!testOutbox && !mailConfigured()) return false;
-  const attachment = await bannerAttachment();
-  if (attachment) mail = { ...mail, attachments: [attachment] };
   if (testOutbox) {
     testOutbox.push(mail);
     return true;
   }
+  if (!mailConfigured()) return false;
   try {
     const c = config();
     await (await transport()).sendMail({
       from: `SalesPilot <${c.SMTP_FROM || c.SMTP_USER}>`, to: mail.to, subject: mail.subject, text: mail.text, html: mail.html,
       ...(mail.replyTo ? { replyTo: mail.replyTo } : {}),
-      ...(mail.attachments ? { attachments: mail.attachments } : {}),
       ...(mail.calendar ? { icalEvent: { method: mail.calendar.method, filename: "invite.ics", content: mail.calendar.content } } : {}),
     });
     logger.info("mail.sent", { kind });

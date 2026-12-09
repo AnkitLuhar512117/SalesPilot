@@ -17,7 +17,7 @@
 - Orchestrator run log ("How this was made") on briefs and debriefs.
 - MCP server at `/api/mcp` with personal access tokens, and a Skill file for IDE agents. No approval tool.
 - Landing page: new headline and problem statement, human-in-the-loop subheading, boarding-pass strip.
-- Every email the app sends carries the SalesPilot banner (`public/email/banner.png`, drawn by `npm run email:banner` with the live address) as an attachment, once `APP_URL` is the site's https address; if it can't be loaded the email goes without it. The footer card is restyled to match it, and the text footer now says "Sent with SalesPilot".
+- The email footer card is restyled to match the A2 "sunrise card" banner (Beam on a yellow sun, the SalesPilot wordmark, the site link), and the text footer now says "Sent with SalesPilot". Emails carry no attachment besides calendar invitations.
 - Flight SP-101 (`/flight`): a 56-second cartoon opened by scanning or tapping the QR code on the boarding pass. Drawn characters at a made-up B2B consulting firm lose time to research, briefs, call notes, follow-ups and CRM updates and miss a deadline; then Beam flies in with SalesPilot. Drawn in SVG and animated with CSS (no video file, nothing to pay for). It plays like a video (pause, scene steps, replay, keyboard, full screen where the browser allows), honours reduced motion, and the story is also on the page as text.
 - Two sample meeting transcripts (a new client, then the follow-up) and a step-by-step pipeline check list in `docs/samples`.
 - A third, shorter sample (Harbourline Logistics) for a quick check, with an unplanned attendee on purpose.

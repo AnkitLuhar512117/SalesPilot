@@ -80,20 +80,11 @@ describe("email footer", () => {
     expect(mail.html).toContain("EVERY CALL");
   });
 
-  it("attaches the banner to every email once the site has its https address, and never before", async () => {
+  it("sends emails without attachments", async () => {
     setEnv({ APP_URL: "https://salespilot.example.app" });
     const outbox = captureMailForTests();
     await sendMail({ to: "a@example.com", subject: "Hi", ...layout("Hi", ["Body"]) }, "test");
-    const attached = outbox[0]!.attachments;
-    expect(attached).toHaveLength(1);
-    expect(attached![0]).toMatchObject({ filename: "salespilot.png", contentType: "image/png" });
-    // It is the drawn banner: a PNG file.
-    expect(attached![0]!.content.subarray(1, 4).toString()).toBe("PNG");
-    expect(attached![0]!.content.equals(readFileSync("public/email/banner.png"))).toBe(true);
-
-    setEnv({ APP_URL: "http://localhost:3000" });
-    await sendMail({ to: "b@example.com", subject: "Hi", ...layout("Hi", ["Body"]) }, "test");
-    expect(outbox[1]!.attachments).toBeUndefined();
+    expect(outbox[0]).not.toHaveProperty("attachments");
   });
 });
 
